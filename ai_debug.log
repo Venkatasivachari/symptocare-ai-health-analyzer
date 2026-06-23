@@ -1,0 +1,1964 @@
+2026-02-20 02:23:03,285 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:23:03,285 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:23:03,371 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:23:03,371 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:23:05,667 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:23:05,667 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:23:05,731 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:23:05,731 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:23:07,782 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:23:07,782 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:23:08,024 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:23:08,024 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:23:29,845 [symptocare.ai] analyze_symptoms_ai called — symptoms=['fever', 'cough', 'headache', 'body pain', 'fatigue'], severity=moderate
+2026-02-20 02:23:29,845 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:23:29,846 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:23:30,484 [symptocare.ai] Groq API response: HTTP 429
+2026-02-20 02:23:30,484 [symptocare.ai] Groq API error: HTTP 429 — {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99594, Requested 694. Please try again in 4m8.832s. Need more tokens? Upgrade to Dev Tier today at https:/
+2026-02-20 02:24:21,689 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:24:21,689 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:24:21,751 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:24:21,751 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:24:25,470 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:24:25,472 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:24:26,594 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:24:26,595 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:24:29,331 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:24:29,331 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:24:29,603 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:24:29,603 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:24:42,224 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:24:42,225 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:24:42,259 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:24:42,260 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:24:46,269 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:24:46,270 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:24:46,539 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:24:46,540 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:25:03,433 [symptocare.ai] analyze_symptoms_ai called — symptoms=['fever', 'cough', 'headache', 'body pain', 'fatigue'], severity=moderate
+2026-02-20 02:25:03,434 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:25:03,434 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:25:03,974 [symptocare.ai] Groq API response: HTTP 429
+2026-02-20 02:25:03,974 [symptocare.ai] Groq API error: HTTP 429 — {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99525, Requested 694. Please try again in 3m9.216s. Need more tokens? Upgrade to Dev Tier today at https:/
+2026-02-20 02:25:05,971 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:25:05,972 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:25:06,011 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:25:06,012 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:25:30,439 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:25:30,440 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:25:30,461 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:25:30,461 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:25:33,939 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:25:33,939 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:25:33,990 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:25:33,990 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:26:09,926 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:26:09,927 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:26:09,945 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:26:09,945 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:26:13,087 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:26:13,088 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:26:13,152 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:26:13,153 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:26:24,498 [symptocare.ai] analyze_symptoms_ai called — symptoms=['fever', 'cough', 'headache', 'body pain', 'fatigue'], severity=moderate
+2026-02-20 02:26:24,498 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:26:24,499 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:26:24,872 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:26:24,873 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99431,
+2026-02-20 02:26:24,873 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:26:24,873 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:26:27,021 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:26:27,022 [symptocare.ai] Response: 2941 chars, finish=stop, tokens=749
+2026-02-20 02:26:27,022 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:26:27,022 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 45,
+  "diagnosis_summary": "The patient's symptoms of fever, cough, headache, body pain, and fatigue, which have worsened over a few days, suggest a possible viral infection, likely a common cold or flu. However, this is not a clinical diagnosis and should...
+2026-02-20 02:26:27,022 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: medium, risk_score: 45
+2026-02-20 02:26:27,024 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 45.0, diseases: 3
+2026-02-20 02:26:27,024 [symptocare.ai]   -> Influenza (70.0% confidence)
+2026-02-20 02:26:27,024 [symptocare.ai]   -> Common Cold (40.0% confidence)
+2026-02-20 02:26:27,024 [symptocare.ai]   -> Viral Pharyngitis (30.0% confidence)
+2026-02-20 02:26:54,699 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:26:54,700 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:26:54,723 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:26:54,724 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:27:01,717 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:27:01,718 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:27:01,725 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:27:01,725 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:27:05,251 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:27:05,252 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:27:05,360 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:27:05,361 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:27:09,179 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:27:09,179 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:27:09,199 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:27:09,200 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:27:10,154 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Chest Pain', 'Shortness of Breath', 'Dizziness', 'Nausea'], severity=severe
+2026-02-20 02:27:10,155 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:27:10,155 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:27:10,746 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:27:10,746 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99378,
+2026-02-20 02:27:10,747 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:27:10,747 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:27:12,955 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:27:12,955 [symptocare.ai] Response: 3086 chars, finish=stop, tokens=733
+2026-02-20 02:27:12,956 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:27:12,956 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 85,
+  "diagnosis_summary": "The patient's symptoms of severe chest pain, shortness of breath, dizziness, and nausea, especially with a sudden onset while exerting themselves, are highly concerning for a potential acute cardiovascular event. Given their pre-e...
+2026-02-20 02:27:12,956 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: high, risk_score: 85
+2026-02-20 02:27:12,957 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 85.0, diseases: 3
+2026-02-20 02:27:12,957 [symptocare.ai]   -> Acute Coronary Syndrome (ACS) (80.0% confidence)
+2026-02-20 02:27:12,957 [symptocare.ai]   -> Myocardial Infarction (Heart Attack) (70.0% confidence)
+2026-02-20 02:27:12,957 [symptocare.ai]   -> Angina (60.0% confidence)
+2026-02-20 02:27:38,890 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:27:38,891 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:27:39,012 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:27:39,013 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:28:34,000 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Cough'], severity=moderate
+2026-02-20 02:28:34,001 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:28:34,001 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:28:34,689 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Cough'], severity=moderate
+2026-02-20 02:28:34,690 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:28:34,690 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:28:35,540 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:28:35,540 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99945,
+2026-02-20 02:28:35,540 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:28:35,541 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:28:37,561 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:28:37,562 [symptocare.ai] Response: 2163 chars, finish=stop, tokens=552
+2026-02-20 02:28:37,562 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:28:37,562 [symptocare.ai] Content preview: {
+  "risk_level": "low",
+  "risk_score": 20,
+  "diagnosis_summary": "The patient's moderate cough for a few days may indicate a common upper respiratory infection. However, this is not a clinical diagnosis and further evaluation is recommended if symptoms persist or worsen.",
+  "recommendations": [
+...
+2026-02-20 02:28:37,563 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: low, risk_score: 20
+2026-02-20 02:28:37,563 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: low, score: 20.0, diseases: 3
+2026-02-20 02:28:37,563 [symptocare.ai]   -> Common Cold (60.0% confidence)
+2026-02-20 02:28:37,564 [symptocare.ai]   -> Acute Bronchitis (30.0% confidence)
+2026-02-20 02:28:37,564 [symptocare.ai]   -> Influenza (10.0% confidence)
+2026-02-20 02:28:37,580 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Cough'], severity=moderate
+2026-02-20 02:28:37,580 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:28:37,580 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:28:38,241 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 02:28:38,242 [symptocare.ai] Response: 3441 chars, finish=stop, tokens=832
+2026-02-20 02:28:38,242 [symptocare.ai] Content preview: {
+  "risk_level": "low",
+  "risk_score": 20,
+  "diagnosis_summary": "The patient's symptoms suggest a common respiratory issue, possibly a viral infection, but this is not a clinical diagnosis and should be evaluated by a healthcare professional. The moderate cough could be a sign of various conditi...
+2026-02-20 02:28:38,243 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: low, risk_score: 20
+2026-02-20 02:28:38,244 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: low, score: 20.0, diseases: 3
+2026-02-20 02:28:38,244 [symptocare.ai]   -> Acute Bronchitis (60.0% confidence)
+2026-02-20 02:28:38,246 [symptocare.ai]   -> Common Cold (40.0% confidence)
+2026-02-20 02:28:38,246 [symptocare.ai]   -> Allergic Rhinitis (20.0% confidence)
+2026-02-20 02:28:38,272 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Cough'], severity=moderate
+2026-02-20 02:28:38,272 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:28:38,273 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:28:39,009 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:28:39,009 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99999,
+2026-02-20 02:28:39,010 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:28:39,010 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:28:39,783 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:28:39,784 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99999,
+2026-02-20 02:28:39,784 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:28:39,785 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:28:41,988 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:28:41,988 [symptocare.ai] Response: 2279 chars, finish=stop, tokens=573
+2026-02-20 02:28:41,989 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:28:41,989 [symptocare.ai] Content preview: {
+  "risk_level": "low",
+  "risk_score": 20,
+  "diagnosis_summary": "The patient's moderate cough for a few days may indicate a common upper respiratory infection or allergy. However, this is not a clinical diagnosis and further evaluation is recommended if symptoms persist or worsen.",
+  "recommend...
+2026-02-20 02:28:41,989 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: low, risk_score: 20
+2026-02-20 02:28:41,990 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: low, score: 20.0, diseases: 3
+2026-02-20 02:28:41,990 [symptocare.ai]   -> Common Cold (60.0% confidence)
+2026-02-20 02:28:41,991 [symptocare.ai]   -> Allergic Rhinitis (30.0% confidence)
+2026-02-20 02:28:41,991 [symptocare.ai]   -> Acute Bronchitis (10.0% confidence)
+2026-02-20 02:28:42,099 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:28:42,100 [symptocare.ai] Response: 2519 chars, finish=stop, tokens=633
+2026-02-20 02:28:42,100 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:28:42,100 [symptocare.ai] Content preview: {
+  "risk_level": "low",
+  "risk_score": 20,
+  "diagnosis_summary": "The patient's moderate cough for a few days may indicate a common upper respiratory infection. However, this is not a clinical diagnosis and further evaluation is needed to determine the underlying cause. Please consult a healthcar...
+2026-02-20 02:28:42,100 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: low, risk_score: 20
+2026-02-20 02:28:42,101 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: low, score: 20.0, diseases: 3
+2026-02-20 02:28:42,101 [symptocare.ai]   -> Common Cold (60.0% confidence)
+2026-02-20 02:28:42,101 [symptocare.ai]   -> Acute Bronchitis (30.0% confidence)
+2026-02-20 02:28:42,102 [symptocare.ai]   -> Influenza (10.0% confidence)
+2026-02-20 02:34:38,809 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Cough'], severity=moderate
+2026-02-20 02:34:38,810 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:34:38,810 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:34:39,353 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Cough'], severity=moderate
+2026-02-20 02:34:39,355 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:34:39,355 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:34:40,283 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:34:40,284 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99581,
+2026-02-20 02:34:40,286 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:34:40,287 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:34:40,873 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:34:40,876 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99581,
+2026-02-20 02:34:40,876 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:34:40,877 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:34:43,051 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:34:43,052 [symptocare.ai] Response: 2278 chars, finish=stop, tokens=574
+2026-02-20 02:34:43,054 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:34:43,054 [symptocare.ai] Content preview: {
+  "risk_level": "low",
+  "risk_score": 20,
+  "diagnosis_summary": "The patient's moderate cough for a few days may indicate a common upper respiratory infection or allergy. However, this is not a clinical diagnosis and further evaluation is recommended if symptoms persist or worsen.",
+  "recommend...
+2026-02-20 02:34:43,054 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: low, risk_score: 20
+2026-02-20 02:34:43,055 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: low, score: 20.0, diseases: 3
+2026-02-20 02:34:43,055 [symptocare.ai]   -> Common Cold (60.0% confidence)
+2026-02-20 02:34:43,055 [symptocare.ai]   -> Allergic Rhinitis (30.0% confidence)
+2026-02-20 02:34:43,055 [symptocare.ai]   -> Acute Bronchitis (10.0% confidence)
+2026-02-20 02:34:43,059 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:34:43,059 [symptocare.ai] Response: 2241 chars, finish=stop, tokens=569
+2026-02-20 02:34:43,059 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:34:43,060 [symptocare.ai] Content preview: {
+  "risk_level": "low",
+  "risk_score": 20,
+  "diagnosis_summary": "The patient's moderate cough for a few days may indicate a common upper respiratory infection. However, this is not a clinical diagnosis and further evaluation is recommended if symptoms persist or worsen.",
+  "recommendations": [
+...
+2026-02-20 02:34:43,060 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: low, risk_score: 20
+2026-02-20 02:34:43,060 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: low, score: 20.0, diseases: 3
+2026-02-20 02:34:43,060 [symptocare.ai]   -> Common Cold (60.0% confidence)
+2026-02-20 02:34:43,060 [symptocare.ai]   -> Acute Bronchitis (30.0% confidence)
+2026-02-20 02:34:43,061 [symptocare.ai]   -> Influenza (10.0% confidence)
+2026-02-20 02:34:43,067 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Cough'], severity=moderate
+2026-02-20 02:34:43,068 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:34:43,068 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:34:43,626 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Cough'], severity=moderate
+2026-02-20 02:34:43,626 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:34:43,626 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:34:44,280 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:34:44,280 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99576,
+2026-02-20 02:34:44,280 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:34:44,281 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:34:44,893 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:34:44,893 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99576,
+2026-02-20 02:34:44,894 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:34:44,894 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:34:46,327 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:34:46,328 [symptocare.ai] Response: 2343 chars, finish=stop, tokens=586
+2026-02-20 02:34:46,328 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:34:46,328 [symptocare.ai] Content preview: {
+  "risk_level": "low",
+  "risk_score": 20,
+  "diagnosis_summary": "The patient's moderate cough for a few days suggests a possible viral upper respiratory tract infection or allergic reaction. However, this is not a clinical diagnosis and further evaluation is needed to determine the underlying ca...
+2026-02-20 02:34:46,328 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: low, risk_score: 20
+2026-02-20 02:34:46,329 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: low, score: 20.0, diseases: 3
+2026-02-20 02:34:46,329 [symptocare.ai]   -> Common Cold (60.0% confidence)
+2026-02-20 02:34:46,329 [symptocare.ai]   -> Allergic Rhinitis (30.0% confidence)
+2026-02-20 02:34:46,329 [symptocare.ai]   -> Acute Bronchitis (10.0% confidence)
+2026-02-20 02:34:47,045 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:34:47,045 [symptocare.ai] Response: 2511 chars, finish=stop, tokens=629
+2026-02-20 02:34:47,046 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:34:47,046 [symptocare.ai] Content preview: {
+  "risk_level": "low",
+  "risk_score": 20,
+  "diagnosis_summary": "The patient's moderate cough for a few days may indicate a common upper respiratory infection. However, this is not a clinical diagnosis and further evaluation is needed to determine the underlying cause. Please consult a healthcar...
+2026-02-20 02:34:47,046 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: low, risk_score: 20
+2026-02-20 02:34:47,047 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: low, score: 20.0, diseases: 3
+2026-02-20 02:34:47,047 [symptocare.ai]   -> Common Cold (60.0% confidence)
+2026-02-20 02:34:47,047 [symptocare.ai]   -> Acute Bronchitis (30.0% confidence)
+2026-02-20 02:34:47,047 [symptocare.ai]   -> Influenza (10.0% confidence)
+2026-02-20 02:38:00,501 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 02:38:00,502 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:38:00,502 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:38:01,055 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 02:38:01,056 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:38:01,056 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:38:01,707 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:38:01,709 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99348,
+2026-02-20 02:38:01,709 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:38:01,710 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:38:02,276 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:38:02,277 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99348,
+2026-02-20 02:38:02,278 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:38:02,278 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:38:04,371 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:38:04,372 [symptocare.ai] Response: 2342 chars, finish=stop, tokens=582
+2026-02-20 02:38:04,373 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:38:04,373 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's report of moderate shortness of breath for a few days suggests a possible respiratory or cardiovascular issue, but further evaluation is needed to determine the underlying cause. This analysis is not a clinical dia...
+2026-02-20 02:38:04,374 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: medium, risk_score: 40
+2026-02-20 02:38:04,374 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 3
+2026-02-20 02:38:04,374 [symptocare.ai]   -> Asthma (60.0% confidence)
+2026-02-20 02:38:04,374 [symptocare.ai]   -> Chronic Obstructive Pulmonary Disease (COPD) (40.0% confidence)
+2026-02-20 02:38:04,375 [symptocare.ai]   -> Heart Failure (30.0% confidence)
+2026-02-20 02:38:04,383 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 02:38:04,384 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:38:04,384 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:38:05,012 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:38:05,012 [symptocare.ai] Response: 2602 chars, finish=stop, tokens=625
+2026-02-20 02:38:05,013 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:38:05,013 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's report of moderate shortness of breath for a few days suggests a possible respiratory or cardiovascular issue, but further evaluation is needed to determine the underlying cause. This analysis is not a clinical dia...
+2026-02-20 02:38:05,013 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: medium, risk_score: 40
+2026-02-20 02:38:05,014 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 3
+2026-02-20 02:38:05,014 [symptocare.ai]   -> Asthma (60.0% confidence)
+2026-02-20 02:38:05,014 [symptocare.ai]   -> Chronic Obstructive Pulmonary Disease (COPD) (40.0% confidence)
+2026-02-20 02:38:05,015 [symptocare.ai]   -> Heart Failure (30.0% confidence)
+2026-02-20 02:38:05,027 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 02:38:05,027 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:38:05,028 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:38:05,639 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:38:05,639 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99343,
+2026-02-20 02:38:05,639 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:38:05,639 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:38:06,188 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:38:06,189 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99343,
+2026-02-20 02:38:06,189 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:38:06,189 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:38:08,364 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:38:08,365 [symptocare.ai] Response: 2464 chars, finish=stop, tokens=603
+2026-02-20 02:38:08,365 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:38:08,366 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's report of moderate shortness of breath for a few days suggests a possible respiratory or cardiovascular issue. However, without further information, it's not possible to provide a definitive diagnosis. This analysi...
+2026-02-20 02:38:08,366 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: medium, risk_score: 40
+2026-02-20 02:38:08,367 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 3
+2026-02-20 02:38:08,367 [symptocare.ai]   -> Asthma (60.0% confidence)
+2026-02-20 02:38:08,368 [symptocare.ai]   -> Chronic Obstructive Pulmonary Disease (COPD) (40.0% confidence)
+2026-02-20 02:38:08,368 [symptocare.ai]   -> Heart Failure (30.0% confidence)
+2026-02-20 02:38:08,466 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:38:08,467 [symptocare.ai] Response: 2584 chars, finish=stop, tokens=627
+2026-02-20 02:38:08,467 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:38:08,467 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's report of moderate shortness of breath for a few days suggests a possible respiratory or cardiovascular issue. However, without further information, it's not possible to provide a definitive diagnosis. This analysi...
+2026-02-20 02:38:08,467 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: medium, risk_score: 40
+2026-02-20 02:38:08,469 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 3
+2026-02-20 02:38:08,470 [symptocare.ai]   -> Asthma (60.0% confidence)
+2026-02-20 02:38:08,470 [symptocare.ai]   -> Chronic Obstructive Pulmonary Disease (COPD) (40.0% confidence)
+2026-02-20 02:38:08,470 [symptocare.ai]   -> Anxiety Disorder (20.0% confidence)
+2026-02-20 02:39:11,495 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 02:39:11,496 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:39:11,497 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:39:12,058 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 02:39:12,059 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:39:12,060 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:39:12,788 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:39:12,789 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99933,
+2026-02-20 02:39:12,790 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:39:12,790 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:39:14,621 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 02:39:14,622 [symptocare.ai] Response: 2982 chars, finish=stop, tokens=718
+2026-02-20 02:39:14,622 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's symptoms of shortness of breath suggest a potential respiratory issue, but this is not a clinical diagnosis and should be evaluated by a healthcare professional. The moderate severity and short duration of the symp...
+2026-02-20 02:39:14,623 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: medium, risk_score: 40
+2026-02-20 02:39:14,624 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: medium, score: 40.0, diseases: 3
+2026-02-20 02:39:14,624 [symptocare.ai]   -> Asthma (60.0% confidence)
+2026-02-20 02:39:14,624 [symptocare.ai]   -> Bronchitis (40.0% confidence)
+2026-02-20 02:39:14,625 [symptocare.ai]   -> Pneumonia (20.0% confidence)
+2026-02-20 02:39:14,633 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 02:39:14,633 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:39:14,633 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:39:15,221 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:39:15,222 [symptocare.ai] Response: 2793 chars, finish=stop, tokens=658
+2026-02-20 02:39:15,222 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:39:15,222 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's report of moderate shortness of breath for today suggests a possible respiratory or cardiovascular issue, but it's essential to note that this is not a clinical diagnosis and further evaluation is required to deter...
+2026-02-20 02:39:15,223 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: medium, risk_score: 40
+2026-02-20 02:39:15,223 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 3
+2026-02-20 02:39:15,223 [symptocare.ai]   -> Acute Bronchitis (60.0% confidence)
+2026-02-20 02:39:15,223 [symptocare.ai]   -> Asthma (40.0% confidence)
+2026-02-20 02:39:15,223 [symptocare.ai]   -> Anxiety Disorder (20.0% confidence)
+2026-02-20 02:39:15,233 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 02:39:15,233 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:39:15,233 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:39:15,949 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:39:15,950 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99999,
+2026-02-20 02:39:15,951 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:39:15,952 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:39:16,536 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:39:16,537 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99999,
+2026-02-20 02:39:16,537 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:39:16,538 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:39:18,714 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:39:18,716 [symptocare.ai] Response: 2456 chars, finish=stop, tokens=598
+2026-02-20 02:39:18,716 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:39:18,717 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's report of moderate shortness of breath for today suggests a possible respiratory or cardiovascular issue, but it's essential to note that this is not a clinical diagnosis and further evaluation is required to deter...
+2026-02-20 02:39:18,717 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: medium, risk_score: 40
+2026-02-20 02:39:18,718 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 3
+2026-02-20 02:39:18,718 [symptocare.ai]   -> Acute Bronchitis (60.0% confidence)
+2026-02-20 02:39:18,719 [symptocare.ai]   -> Asthma (40.0% confidence)
+2026-02-20 02:39:18,719 [symptocare.ai]   -> Anxiety Disorder (20.0% confidence)
+2026-02-20 02:39:18,740 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:39:18,740 [symptocare.ai] Response: 2576 chars, finish=stop, tokens=619
+2026-02-20 02:39:18,741 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:39:18,741 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's report of moderate shortness of breath for today suggests a possible respiratory or cardiovascular issue, but it's essential to note that this is not a clinical diagnosis and further evaluation is required to deter...
+2026-02-20 02:39:18,741 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: medium, risk_score: 40
+2026-02-20 02:39:18,742 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 3
+2026-02-20 02:39:18,742 [symptocare.ai]   -> Acute Bronchitis (60.0% confidence)
+2026-02-20 02:39:18,742 [symptocare.ai]   -> Asthma (40.0% confidence)
+2026-02-20 02:39:18,742 [symptocare.ai]   -> Anxiety Disorder (20.0% confidence)
+2026-02-20 02:39:43,082 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Headache'], severity=severe
+2026-02-20 02:39:43,083 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:39:43,083 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:39:43,631 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Headache'], severity=severe
+2026-02-20 02:39:43,631 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:39:43,631 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:39:44,328 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:39:44,329 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99966,
+2026-02-20 02:39:44,329 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:39:44,329 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:39:44,983 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:39:44,984 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99966,
+2026-02-20 02:39:44,984 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:39:44,985 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:39:47,355 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:39:47,356 [symptocare.ai] Response: 2807 chars, finish=stop, tokens=663
+2026-02-20 02:39:47,356 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:39:47,356 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe headache that has lasted a few days warrants medical attention. This could be indicative of various conditions, ranging from migraines to more serious issues like infections or neurological disorders. Please...
+2026-02-20 02:39:47,356 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: medium, risk_score: 40
+2026-02-20 02:39:47,357 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 3
+2026-02-20 02:39:47,357 [symptocare.ai]   -> Tension Headache (60.0% confidence)
+2026-02-20 02:39:47,357 [symptocare.ai]   -> Migraine (40.0% confidence)
+2026-02-20 02:39:47,357 [symptocare.ai]   -> Sinusitis (30.0% confidence)
+2026-02-20 02:39:47,364 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Headache'], severity=severe
+2026-02-20 02:39:47,365 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:39:47,365 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:39:48,036 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:39:48,037 [symptocare.ai] Response: 2963 chars, finish=stop, tokens=682
+2026-02-20 02:39:48,037 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:39:48,037 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe headache that has lasted for a few days warrants medical attention. This could be indicative of various conditions, ranging from migraines to more serious issues like infections or neurological problems. Ple...
+2026-02-20 02:39:48,038 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: medium, risk_score: 40
+2026-02-20 02:39:48,039 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 3
+2026-02-20 02:39:48,039 [symptocare.ai]   -> Tension Headache (60.0% confidence)
+2026-02-20 02:39:48,039 [symptocare.ai]   -> Migraine (40.0% confidence)
+2026-02-20 02:39:48,039 [symptocare.ai]   -> Sinusitis (30.0% confidence)
+2026-02-20 02:39:48,047 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Headache'], severity=severe
+2026-02-20 02:39:48,047 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:39:48,048 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:39:48,806 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:39:48,806 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99961,
+2026-02-20 02:39:48,807 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:39:48,807 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:39:49,490 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:39:49,491 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99961,
+2026-02-20 02:39:49,491 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:39:49,492 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:39:52,404 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:39:52,404 [symptocare.ai] Response: 2891 chars, finish=stop, tokens=676
+2026-02-20 02:39:52,405 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:39:52,405 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe headache that has lasted for a few days warrants medical attention. This could be indicative of various conditions, ranging from migraines to more serious issues like infections or neurological problems. Ple...
+2026-02-20 02:39:52,405 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: medium, risk_score: 40
+2026-02-20 02:39:52,407 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 3
+2026-02-20 02:39:52,407 [symptocare.ai]   -> Tension Headache (60.0% confidence)
+2026-02-20 02:39:52,407 [symptocare.ai]   -> Migraine (40.0% confidence)
+2026-02-20 02:39:52,407 [symptocare.ai]   -> Sinusitis (30.0% confidence)
+2026-02-20 02:39:52,426 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:39:52,427 [symptocare.ai] Response: 2966 chars, finish=stop, tokens=697
+2026-02-20 02:39:52,427 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:39:52,427 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe headache that has lasted a few days warrants attention. This could be indicative of various conditions, ranging from common issues like tension headaches or migraines to more serious concerns. Please note th...
+2026-02-20 02:39:52,427 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: medium, risk_score: 40
+2026-02-20 02:39:52,428 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 3
+2026-02-20 02:39:52,428 [symptocare.ai]   -> Tension Headache (60.0% confidence)
+2026-02-20 02:39:52,428 [symptocare.ai]   -> Migraine (40.0% confidence)
+2026-02-20 02:39:52,428 [symptocare.ai]   -> Sinusitis (20.0% confidence)
+2026-02-20 02:40:24,874 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Fever'], severity=severe
+2026-02-20 02:40:24,874 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:40:24,874 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:40:25,507 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Fever'], severity=severe
+2026-02-20 02:40:25,508 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:40:25,508 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:40:26,297 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:40:26,298 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99918,
+2026-02-20 02:40:26,298 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:40:26,298 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:40:26,895 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:40:26,896 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99918,
+2026-02-20 02:40:26,896 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:40:26,896 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:40:29,224 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:40:29,224 [symptocare.ai] Response: 2801 chars, finish=stop, tokens=674
+2026-02-20 02:40:29,224 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:40:29,225 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 80,
+  "diagnosis_summary": "The patient's severe fever lasting more than 2 weeks suggests a potentially serious underlying infection or inflammatory condition. This is not a clinical diagnosis, and a thorough medical evaluation is necessary to determine the ...
+2026-02-20 02:40:29,225 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: high, risk_score: 80
+2026-02-20 02:40:29,225 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 80.0, diseases: 3
+2026-02-20 02:40:29,225 [symptocare.ai]   -> Infectious Mononucleosis (60.0% confidence)
+2026-02-20 02:40:29,225 [symptocare.ai]   -> Tuberculosis (50.0% confidence)
+2026-02-20 02:40:29,227 [symptocare.ai]   -> Pyelonephritis (40.0% confidence)
+2026-02-20 02:40:29,234 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Fever'], severity=severe
+2026-02-20 02:40:29,234 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:40:29,234 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:40:29,853 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:40:29,854 [symptocare.ai] Response: 3092 chars, finish=stop, tokens=732
+2026-02-20 02:40:29,854 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:40:29,854 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 80,
+  "diagnosis_summary": "The patient's severe fever lasting more than 2 weeks suggests a potentially serious infection or inflammatory condition. This is not a clinical diagnosis, and a thorough medical evaluation is necessary to determine the underlying ...
+2026-02-20 02:40:29,855 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: high, risk_score: 80
+2026-02-20 02:40:29,855 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 80.0, diseases: 3
+2026-02-20 02:40:29,855 [symptocare.ai]   -> Infectious Mononucleosis (60.0% confidence)
+2026-02-20 02:40:29,855 [symptocare.ai]   -> Tuberculosis (TB) (50.0% confidence)
+2026-02-20 02:40:29,855 [symptocare.ai]   -> Pyelonephritis (40.0% confidence)
+2026-02-20 02:40:29,862 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Fever'], severity=severe
+2026-02-20 02:40:29,863 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:40:29,863 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:40:30,596 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:40:30,596 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99912,
+2026-02-20 02:40:30,597 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:40:30,597 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:40:31,271 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:40:31,271 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99912,
+2026-02-20 02:40:31,272 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:40:31,272 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:40:33,677 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:40:33,678 [symptocare.ai] Response: 2598 chars, finish=stop, tokens=630
+2026-02-20 02:40:33,678 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:40:33,679 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 80,
+  "diagnosis_summary": "The patient's severe fever lasting more than 2 weeks suggests a potentially serious infection or inflammatory condition. This is not a clinical diagnosis, and a thorough medical evaluation is necessary to determine the underlying ...
+2026-02-20 02:40:33,679 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: high, risk_score: 80
+2026-02-20 02:40:33,680 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 80.0, diseases: 3
+2026-02-20 02:40:33,680 [symptocare.ai]   -> Infectious Mononucleosis (60.0% confidence)
+2026-02-20 02:40:33,681 [symptocare.ai]   -> Tuberculosis (50.0% confidence)
+2026-02-20 02:40:33,681 [symptocare.ai]   -> Malaria (40.0% confidence)
+2026-02-20 02:40:33,699 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:40:33,700 [symptocare.ai] Response: 2607 chars, finish=stop, tokens=638
+2026-02-20 02:40:33,700 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:40:33,701 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 80,
+  "diagnosis_summary": "The patient's severe fever lasting more than 2 weeks suggests a potentially serious underlying infection or inflammatory condition. This is not a clinical diagnosis, and a thorough medical evaluation is necessary to determine the ...
+2026-02-20 02:40:33,701 [symptocare.ai] Parsed JSON — raw diseases: 3, risk_level: high, risk_score: 80
+2026-02-20 02:40:33,702 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 80.0, diseases: 3
+2026-02-20 02:40:33,702 [symptocare.ai]   -> Infectious Mononucleosis (60.0% confidence)
+2026-02-20 02:40:33,702 [symptocare.ai]   -> Tuberculosis (50.0% confidence)
+2026-02-20 02:40:33,703 [symptocare.ai]   -> Pyelonephritis (40.0% confidence)
+2026-02-20 02:45:16,544 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:45:16,544 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:45:16,559 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:45:16,559 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:45:18,652 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:45:18,653 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:45:18,744 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:45:18,744 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:45:20,219 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:45:20,220 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:45:20,386 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:45:20,386 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:45:57,601 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:45:57,602 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:45:57,620 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:45:57,620 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:46:34,609 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Fever', 'Cough', 'Sore Throat'], severity=moderate
+2026-02-20 02:46:34,610 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:46:34,610 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:46:35,002 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:46:35,003 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99491,
+2026-02-20 02:46:35,003 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:46:35,004 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:46:36,888 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:46:36,890 [symptocare.ai] Response: 2690 chars, finish=stop, tokens=653
+2026-02-20 02:46:36,891 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:46:36,892 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's symptoms of fever, cough, and sore throat for a few days suggest a common upper respiratory tract infection, likely viral in nature. However, it's essential to note that this is not a clinical diagnosis and further...
+2026-02-20 02:46:36,893 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 02:46:36,893 [symptocare.ai] Using AI-provided medicines for Acute Pharyngitis: 3 medicines
+2026-02-20 02:46:36,894 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 02:46:36,895 [symptocare.ai]   -> Acute Pharyngitis (80.0% confidence)
+2026-02-20 02:47:37,650 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Cough'], severity=severe
+2026-02-20 02:47:37,652 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:47:37,653 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:47:38,250 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Cough'], severity=severe
+2026-02-20 02:47:38,252 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:47:38,253 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:47:39,046 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:47:39,047 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99417,
+2026-02-20 02:47:39,048 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:47:39,048 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:47:39,661 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:47:39,662 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99417,
+2026-02-20 02:47:39,663 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:47:39,664 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:47:41,698 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:47:41,699 [symptocare.ai] Response: 2300 chars, finish=stop, tokens=564
+2026-02-20 02:47:41,701 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:47:41,702 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe cough for a few days suggests a possible respiratory infection, but a definitive diagnosis requires further evaluation. This analysis is not a clinical diagnosis and should not be considered as one. Please c...
+2026-02-20 02:47:41,703 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 02:47:41,703 [symptocare.ai] Using AI-provided medicines for Acute Bronchitis: 2 medicines
+2026-02-20 02:47:41,704 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 02:47:41,704 [symptocare.ai]   -> Acute Bronchitis (70.0% confidence)
+2026-02-20 02:47:41,712 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Cough'], severity=severe
+2026-02-20 02:47:41,713 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:47:41,713 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:47:42,371 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:47:42,372 [symptocare.ai] Response: 2443 chars, finish=stop, tokens=587
+2026-02-20 02:47:42,372 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:47:42,373 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe cough for a few days suggests a possible respiratory infection, but a definitive diagnosis requires further evaluation. This analysis is not a clinical diagnosis and should not be considered as one. Please c...
+2026-02-20 02:47:42,373 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 02:47:42,374 [symptocare.ai] Using AI-provided medicines for Acute Bronchitis: 2 medicines
+2026-02-20 02:47:42,374 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 02:47:42,374 [symptocare.ai]   -> Acute Bronchitis (70.0% confidence)
+2026-02-20 02:47:42,391 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Cough'], severity=severe
+2026-02-20 02:47:42,391 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:47:42,391 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:47:43,143 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:47:43,144 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99412,
+2026-02-20 02:47:43,144 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:47:43,144 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:47:43,757 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:47:43,757 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99412,
+2026-02-20 02:47:43,758 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:47:43,758 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:47:45,876 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:47:45,877 [symptocare.ai] Response: 2429 chars, finish=stop, tokens=583
+2026-02-20 02:47:45,877 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:47:45,877 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe cough for a few days suggests a possible respiratory infection, but a definitive diagnosis requires medical evaluation. This analysis is not a clinical diagnosis and should not be considered as one. Further ...
+2026-02-20 02:47:45,878 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 02:47:45,878 [symptocare.ai] Using AI-provided medicines for Acute Bronchitis: 2 medicines
+2026-02-20 02:47:45,878 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 02:47:45,878 [symptocare.ai]   -> Acute Bronchitis (70.0% confidence)
+2026-02-20 02:47:45,964 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:47:45,965 [symptocare.ai] Response: 2689 chars, finish=stop, tokens=629
+2026-02-20 02:47:45,965 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:47:45,966 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe cough for a few days suggests a possible respiratory infection, but a definitive diagnosis requires further evaluation. This analysis is not a clinical diagnosis and should not be considered as one. Please c...
+2026-02-20 02:47:45,966 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 02:47:45,966 [symptocare.ai] Using AI-provided medicines for Acute Bronchitis: 2 medicines
+2026-02-20 02:47:45,967 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 02:47:45,967 [symptocare.ai]   -> Acute Bronchitis (70.0% confidence)
+2026-02-20 02:49:14,145 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:49:14,146 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:49:14,191 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:49:14,192 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:49:16,936 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:49:16,937 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:49:17,107 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:49:17,108 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:49:21,646 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Fever', 'Cough', 'Chest Pain'], severity=moderate
+2026-02-20 02:49:21,647 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:49:21,647 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:49:22,175 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:49:22,175 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99297,
+2026-02-20 02:49:22,175 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:49:22,175 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:49:24,368 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:49:24,369 [symptocare.ai] Response: 2766 chars, finish=stop, tokens=660
+2026-02-20 02:49:24,369 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:49:24,370 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's symptoms of fever, cough, and chest pain suggest a possible respiratory infection. This is not a clinical diagnosis and further evaluation by a healthcare professional is recommended. The moderate severity and dura...
+2026-02-20 02:49:24,370 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 02:49:24,370 [symptocare.ai] Using AI-provided medicines for Acute Bronchitis: 3 medicines
+2026-02-20 02:49:24,370 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 50.0, diseases: 1
+2026-02-20 02:49:24,372 [symptocare.ai]   -> Acute Bronchitis (100% confidence)
+2026-02-20 02:49:55,254 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:49:55,254 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:49:55,254 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 02:49:55,255 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 02:49:58,420 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Chest Pain'], severity=severe
+2026-02-20 02:49:58,421 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:49:58,421 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:49:59,172 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Chest Pain'], severity=severe
+2026-02-20 02:49:59,173 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:49:59,173 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:49:59,947 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:49:59,947 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99254,
+2026-02-20 02:49:59,948 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:49:59,948 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:50:00,568 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:50:00,569 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99254,
+2026-02-20 02:50:00,570 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:50:00,570 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:50:03,244 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:50:03,245 [symptocare.ai] Response: 3066 chars, finish=stop, tokens=715
+2026-02-20 02:50:03,245 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:50:03,245 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 80,
+  "diagnosis_summary": "The patient's severe chest pain lasting about a week suggests a potentially serious cardiovascular or respiratory condition. However, this is not a clinical diagnosis and further evaluation by a medical professional is necessary t...
+2026-02-20 02:50:03,246 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 80
+2026-02-20 02:50:03,246 [symptocare.ai] Using AI-provided medicines for Acute Coronary Syndrome: 3 medicines
+2026-02-20 02:50:03,246 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 80.0, diseases: 1
+2026-02-20 02:50:03,247 [symptocare.ai]   -> Acute Coronary Syndrome (100% confidence)
+2026-02-20 02:50:03,289 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Chest Pain'], severity=severe
+2026-02-20 02:50:03,289 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:50:03,289 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:50:03,903 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:50:03,904 [symptocare.ai] Response: 3164 chars, finish=stop, tokens=724
+2026-02-20 02:50:03,904 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:50:03,904 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 80,
+  "diagnosis_summary": "The patient's severe chest pain lasting about a week suggests a potentially serious cardiovascular or respiratory condition. However, this is not a clinical diagnosis and further evaluation by a medical professional is necessary t...
+2026-02-20 02:50:03,904 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 80
+2026-02-20 02:50:03,904 [symptocare.ai] Using AI-provided medicines for Acute Coronary Syndrome: 3 medicines
+2026-02-20 02:50:03,905 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 80.0, diseases: 1
+2026-02-20 02:50:03,905 [symptocare.ai]   -> Acute Coronary Syndrome (100% confidence)
+2026-02-20 02:50:03,912 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Chest Pain'], severity=severe
+2026-02-20 02:50:03,912 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:50:03,913 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:50:04,657 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:50:04,657 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99248,
+2026-02-20 02:50:04,657 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:50:04,657 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:50:05,285 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:50:05,286 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99248,
+2026-02-20 02:50:05,286 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:50:05,287 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:50:07,730 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:50:07,730 [symptocare.ai] Response: 3056 chars, finish=stop, tokens=693
+2026-02-20 02:50:07,730 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:50:07,732 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 80,
+  "diagnosis_summary": "The patient's severe chest pain lasting about a week suggests a potentially serious cardiovascular or respiratory condition. However, this is not a clinical diagnosis and further evaluation by a medical professional is necessary t...
+2026-02-20 02:50:07,732 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 80
+2026-02-20 02:50:07,732 [symptocare.ai] Using AI-provided medicines for Acute Coronary Syndrome: 3 medicines
+2026-02-20 02:50:07,732 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 80.0, diseases: 1
+2026-02-20 02:50:07,733 [symptocare.ai]   -> Acute Coronary Syndrome (100% confidence)
+2026-02-20 02:50:07,770 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:50:07,771 [symptocare.ai] Response: 3204 chars, finish=stop, tokens=729
+2026-02-20 02:50:07,771 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:50:07,771 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 80,
+  "diagnosis_summary": "The patient's severe chest pain lasting about a week suggests a potentially serious cardiovascular or respiratory condition. However, this is not a clinical diagnosis and further evaluation by a medical professional is necessary t...
+2026-02-20 02:50:07,771 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 80
+2026-02-20 02:50:07,772 [symptocare.ai] Using AI-provided medicines for Acute Myocardial Infarction: 3 medicines
+2026-02-20 02:50:07,772 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 80.0, diseases: 1
+2026-02-20 02:50:07,772 [symptocare.ai]   -> Acute Myocardial Infarction (100% confidence)
+2026-02-20 02:50:42,340 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Chest Pain'], severity=severe
+2026-02-20 02:50:42,340 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:50:42,340 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:50:42,880 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Chest Pain'], severity=severe
+2026-02-20 02:50:42,880 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:50:42,880 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:50:43,612 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:50:43,613 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99203,
+2026-02-20 02:50:43,613 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:50:43,614 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:50:44,208 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:50:44,209 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99203,
+2026-02-20 02:50:44,209 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:50:44,209 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:50:46,538 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:50:46,539 [symptocare.ai] Response: 3063 chars, finish=stop, tokens=697
+2026-02-20 02:50:46,539 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:50:46,539 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 80,
+  "diagnosis_summary": "The patient's severe chest pain lasting about a week suggests a potentially serious cardiovascular or respiratory condition. However, this is not a clinical diagnosis and further evaluation by a medical professional is necessary t...
+2026-02-20 02:50:46,539 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 80
+2026-02-20 02:50:46,541 [symptocare.ai] Using AI-provided medicines for Acute Coronary Syndrome: 3 medicines
+2026-02-20 02:50:46,541 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 80.0, diseases: 1
+2026-02-20 02:50:46,541 [symptocare.ai]   -> Acute Coronary Syndrome (100% confidence)
+2026-02-20 02:50:46,545 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:50:46,546 [symptocare.ai] Response: 3047 chars, finish=stop, tokens=702
+2026-02-20 02:50:46,546 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:50:46,546 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 80,
+  "diagnosis_summary": "The patient's severe chest pain lasting about a week may indicate a serious underlying condition. This is not a clinical diagnosis, and a medical professional should evaluate the patient to determine the cause. Chest pain can be a...
+2026-02-20 02:50:46,546 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 80
+2026-02-20 02:50:46,546 [symptocare.ai] Using AI-provided medicines for Acute Coronary Syndrome: 3 medicines
+2026-02-20 02:50:46,546 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 80.0, diseases: 1
+2026-02-20 02:50:46,546 [symptocare.ai]   -> Acute Coronary Syndrome (100% confidence)
+2026-02-20 02:50:46,553 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Chest Pain'], severity=severe
+2026-02-20 02:50:46,553 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:50:46,553 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:50:47,100 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Chest Pain'], severity=severe
+2026-02-20 02:50:47,101 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:50:47,101 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:50:47,738 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:50:47,739 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99198,
+2026-02-20 02:50:47,739 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:50:47,739 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:50:48,270 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:50:48,271 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99198,
+2026-02-20 02:50:48,271 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:50:48,271 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:50:50,738 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:50:50,738 [symptocare.ai] Response: 3164 chars, finish=stop, tokens=724
+2026-02-20 02:50:50,738 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:50:50,738 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 80,
+  "diagnosis_summary": "The patient's severe chest pain lasting about a week suggests a potentially serious cardiovascular or respiratory condition. However, this is not a clinical diagnosis and further evaluation by a medical professional is necessary t...
+2026-02-20 02:50:50,738 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 80
+2026-02-20 02:50:50,740 [symptocare.ai] Using AI-provided medicines for Acute Coronary Syndrome: 3 medicines
+2026-02-20 02:50:50,740 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 80.0, diseases: 1
+2026-02-20 02:50:50,740 [symptocare.ai]   -> Acute Coronary Syndrome (100% confidence)
+2026-02-20 02:50:50,754 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:50:50,754 [symptocare.ai] Response: 3166 chars, finish=stop, tokens=720
+2026-02-20 02:50:50,754 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:50:50,754 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 80,
+  "diagnosis_summary": "The patient's severe chest pain lasting about a week suggests a potentially serious cardiovascular or respiratory condition. However, this is not a clinical diagnosis and further evaluation by a medical professional is necessary t...
+2026-02-20 02:50:50,754 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 80
+2026-02-20 02:50:50,756 [symptocare.ai] Using AI-provided medicines for Acute Coronary Syndrome: 3 medicines
+2026-02-20 02:50:50,756 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 80.0, diseases: 1
+2026-02-20 02:50:50,756 [symptocare.ai]   -> Acute Coronary Syndrome (100% confidence)
+2026-02-20 02:50:58,907 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Headache'], severity=severe
+2026-02-20 02:50:58,908 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:50:58,908 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:50:59,501 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Headache'], severity=severe
+2026-02-20 02:50:59,502 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:50:59,502 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:51:00,158 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:51:00,159 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99184,
+2026-02-20 02:51:00,159 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:51:00,159 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:51:00,719 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:51:00,719 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99184,
+2026-02-20 02:51:00,720 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:51:00,720 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:51:02,899 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:51:02,900 [symptocare.ai] Response: 2853 chars, finish=stop, tokens=641
+2026-02-20 02:51:02,900 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:51:02,900 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe headache lasting about a week could indicate a variety of conditions, ranging from tension headaches to more serious issues like migraines or even infections. However, without further symptoms, it's challeng...
+2026-02-20 02:51:02,901 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 02:51:02,901 [symptocare.ai] Using AI-provided medicines for Tension Headache: 2 medicines
+2026-02-20 02:51:02,901 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 02:51:02,901 [symptocare.ai]   -> Tension Headache (100% confidence)
+2026-02-20 02:51:02,910 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Headache'], severity=severe
+2026-02-20 02:51:02,911 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:51:02,911 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:51:03,501 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:51:03,502 [symptocare.ai] Response: 2959 chars, finish=stop, tokens=654
+2026-02-20 02:51:03,502 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:51:03,502 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe headache lasting about a week could indicate a variety of conditions, ranging from tension headaches to more serious issues like migraines or even infections. However, without further symptoms, it's challeng...
+2026-02-20 02:51:03,502 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 02:51:03,502 [symptocare.ai] Using AI-provided medicines for Tension Headache: 2 medicines
+2026-02-20 02:51:03,502 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 02:51:03,503 [symptocare.ai]   -> Tension Headache (100% confidence)
+2026-02-20 02:51:03,509 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Headache'], severity=severe
+2026-02-20 02:51:03,510 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:51:03,510 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:51:04,149 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:51:04,150 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99179,
+2026-02-20 02:51:04,150 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:51:04,151 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:51:04,717 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:51:04,717 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99179,
+2026-02-20 02:51:04,718 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:51:04,719 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:51:07,020 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:51:07,020 [symptocare.ai] Response: 2805 chars, finish=stop, tokens=628
+2026-02-20 02:51:07,021 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:51:07,021 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's severe headache lasting about a week could indicate a variety of conditions, ranging from tension headaches to more serious issues like migraines or even infections. However, without further symptoms, it's challeng...
+2026-02-20 02:51:07,021 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 02:51:07,022 [symptocare.ai] Using AI-provided medicines for Tension Headache: 2 medicines
+2026-02-20 02:51:07,022 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 50.0, diseases: 1
+2026-02-20 02:51:07,022 [symptocare.ai]   -> Tension Headache (100% confidence)
+2026-02-20 02:51:07,038 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:51:07,038 [symptocare.ai] Response: 2807 chars, finish=stop, tokens=627
+2026-02-20 02:51:07,039 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:51:07,039 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe headache lasting about a week could indicate a variety of conditions, ranging from tension headaches to more serious issues like migraines or even infections. However, without further symptoms, it's challeng...
+2026-02-20 02:51:07,039 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 02:51:07,040 [symptocare.ai] Using AI-provided medicines for Tension Headache: 2 medicines
+2026-02-20 02:51:07,040 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 02:51:07,040 [symptocare.ai]   -> Tension Headache (100% confidence)
+2026-02-20 02:54:04,709 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Body Aches'], severity=severe
+2026-02-20 02:54:04,710 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:54:04,710 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:54:05,288 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Body Aches'], severity=severe
+2026-02-20 02:54:05,290 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:54:05,290 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:54:05,976 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:54:05,977 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99928,
+2026-02-20 02:54:05,978 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:54:05,978 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:54:08,167 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:54:08,168 [symptocare.ai] Response: 2710 chars, finish=stop, tokens=614
+2026-02-20 02:54:08,169 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:54:08,169 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's severe body aches for about a week could indicate a viral infection or an inflammatory condition. However, this is not a clinical diagnosis and further evaluation by a healthcare professional is necessary to determ...
+2026-02-20 02:54:08,170 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 02:54:08,171 [symptocare.ai] Using AI-provided medicines for Acute Viral Myositis: 2 medicines
+2026-02-20 02:54:08,171 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 50.0, diseases: 1
+2026-02-20 02:54:08,171 [symptocare.ai]   -> Acute Viral Myositis (100% confidence)
+2026-02-20 02:54:08,180 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Body Aches'], severity=severe
+2026-02-20 02:54:08,182 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:54:08,182 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:54:08,744 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 02:54:08,745 [symptocare.ai] Response: 4242 chars, finish=stop, tokens=975
+2026-02-20 02:54:08,745 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's symptoms of severe body aches for about a week may suggest a viral or bacterial infection, but this is not a clinical diagnosis and should be evaluated by a healthcare professional. The severity and duration of the...
+2026-02-20 02:54:08,746 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 02:54:08,746 [symptocare.ai] Using AI-provided medicines for Influenza: 3 medicines
+2026-02-20 02:54:08,746 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: medium, score: 50.0, diseases: 1
+2026-02-20 02:54:08,747 [symptocare.ai]   -> Influenza (100% confidence)
+2026-02-20 02:54:08,762 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Body Aches'], severity=severe
+2026-02-20 02:54:08,763 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 02:54:08,763 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 02:54:09,417 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:54:09,418 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99999,
+2026-02-20 02:54:09,418 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:54:09,418 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:54:09,973 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 02:54:09,973 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99999,
+2026-02-20 02:54:09,974 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 02:54:09,974 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 02:54:12,167 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:54:12,169 [symptocare.ai] Response: 2757 chars, finish=stop, tokens=623
+2026-02-20 02:54:12,169 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:54:12,169 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's severe body aches for about a week could indicate a viral infection or an inflammatory condition. However, this is not a clinical diagnosis and further evaluation by a healthcare professional is necessary to determ...
+2026-02-20 02:54:12,169 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 02:54:12,169 [symptocare.ai] Using AI-provided medicines for Acute Viral Myositis: 2 medicines
+2026-02-20 02:54:12,169 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 50.0, diseases: 1
+2026-02-20 02:54:12,170 [symptocare.ai]   -> Acute Viral Myositis (100% confidence)
+2026-02-20 02:54:12,265 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 02:54:12,266 [symptocare.ai] Response: 2718 chars, finish=stop, tokens=640
+2026-02-20 02:54:12,266 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 02:54:12,266 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe body aches for about a week could indicate a viral infection or an inflammatory condition. This analysis is not a clinical diagnosis, and a medical professional should be consulted for a definitive evaluatio...
+2026-02-20 02:54:12,267 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 02:54:12,267 [symptocare.ai] Using AI-provided medicines for Influenza: 3 medicines
+2026-02-20 02:54:12,267 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 02:54:12,267 [symptocare.ai]   -> Influenza (100% confidence)
+2026-02-20 03:06:54,458 [symptocare.ai] analyze_symptoms_ai called — symptoms=['allergy'], severity=severe
+2026-02-20 03:06:54,459 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:06:54,460 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:06:55,041 [symptocare.ai] analyze_symptoms_ai called — symptoms=['allergy'], severity=severe
+2026-02-20 03:06:55,042 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:06:55,042 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:06:55,767 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 03:06:55,768 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99112,
+2026-02-20 03:06:55,768 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 03:06:55,769 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 03:06:56,318 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 03:06:56,319 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99112,
+2026-02-20 03:06:56,321 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 03:06:56,321 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 03:06:58,425 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 03:06:58,425 [symptocare.ai] Response: 2609 chars, finish=stop, tokens=616
+2026-02-20 03:06:58,426 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 03:06:58,427 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe allergy symptoms that have lasted about a week suggest a possible allergic reaction, potentially to an environmental or food allergen. This is not a clinical diagnosis and further evaluation is needed to det...
+2026-02-20 03:06:58,427 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 03:06:58,427 [symptocare.ai] Using AI-provided medicines for Allergic Rhinitis: 3 medicines
+2026-02-20 03:06:58,427 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 03:06:58,429 [symptocare.ai]   -> Allergic Rhinitis (100% confidence)
+2026-02-20 03:06:58,438 [symptocare.ai] analyze_symptoms_ai called — symptoms=['allergy'], severity=severe
+2026-02-20 03:06:58,438 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:06:58,439 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:06:58,959 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 03:06:58,959 [symptocare.ai] Response: 2766 chars, finish=stop, tokens=640
+2026-02-20 03:06:58,960 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 03:06:58,960 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe allergy symptoms that have lasted about a week suggest a possible allergic reaction, potentially to an environmental or food allergen. This is not a clinical diagnosis and further evaluation is needed to det...
+2026-02-20 03:06:58,960 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 03:06:58,960 [symptocare.ai] Using AI-provided medicines for Allergic Rhinitis: 2 medicines
+2026-02-20 03:06:58,961 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 03:06:58,961 [symptocare.ai]   -> Allergic Rhinitis (100% confidence)
+2026-02-20 03:06:58,971 [symptocare.ai] analyze_symptoms_ai called — symptoms=['allergy'], severity=severe
+2026-02-20 03:06:58,971 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:06:58,971 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:06:59,655 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 03:06:59,655 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99108,
+2026-02-20 03:06:59,656 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 03:06:59,656 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 03:07:00,222 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 03:07:00,223 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99108,
+2026-02-20 03:07:00,223 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 03:07:00,224 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 03:07:02,318 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 03:07:02,318 [symptocare.ai] Response: 2376 chars, finish=stop, tokens=561
+2026-02-20 03:07:02,318 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 03:07:02,318 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe allergy symptoms that have lasted about a week suggest a possible allergic reaction, potentially to an environmental or food allergen. This is not a clinical diagnosis, and a medical professional should be c...
+2026-02-20 03:07:02,319 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 03:07:02,319 [symptocare.ai] Using AI-provided medicines for Allergic Rhinitis: 2 medicines
+2026-02-20 03:07:02,319 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 03:07:02,319 [symptocare.ai]   -> Allergic Rhinitis (100% confidence)
+2026-02-20 03:07:02,334 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 03:07:02,335 [symptocare.ai] Response: 2360 chars, finish=stop, tokens=562
+2026-02-20 03:07:02,335 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 03:07:02,336 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe allergy symptoms that have lasted about a week suggest a possible allergic reaction, potentially to an environmental or food allergen. This is not a clinical diagnosis and further evaluation is needed to det...
+2026-02-20 03:07:02,336 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 03:07:02,336 [symptocare.ai] Using AI-provided medicines for Allergic Rhinitis: 2 medicines
+2026-02-20 03:07:02,336 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 03:07:02,337 [symptocare.ai]   -> Allergic Rhinitis (100% confidence)
+2026-02-20 03:08:00,982 [symptocare.ai] analyze_symptoms_ai called — symptoms=['allergy'], severity=severe
+2026-02-20 03:08:00,982 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:08:00,983 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:08:01,707 [symptocare.ai] analyze_symptoms_ai called — symptoms=['allergy'], severity=severe
+2026-02-20 03:08:01,708 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:08:01,708 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:08:02,531 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 03:08:02,532 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99992,
+2026-02-20 03:08:02,532 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 03:08:02,533 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 03:08:04,598 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 03:08:04,599 [symptocare.ai] Response: 3569 chars, finish=stop, tokens=821
+2026-02-20 03:08:04,600 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's symptoms suggest a severe allergic reaction, which may be caused by various factors such as environmental allergens, food, or other substances. This is not a clinical diagnosis, and a healthcare professional should...
+2026-02-20 03:08:04,601 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 03:08:04,601 [symptocare.ai] Using AI-provided medicines for Allergic Rhinitis: 3 medicines
+2026-02-20 03:08:04,602 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: medium, score: 50.0, diseases: 1
+2026-02-20 03:08:04,602 [symptocare.ai]   -> Allergic Rhinitis (100% confidence)
+2026-02-20 03:08:04,611 [symptocare.ai] analyze_symptoms_ai called — symptoms=['allergy'], severity=severe
+2026-02-20 03:08:04,612 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:08:04,612 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:08:05,206 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 03:08:05,207 [symptocare.ai] Response: 2464 chars, finish=stop, tokens=581
+2026-02-20 03:08:05,208 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 03:08:05,210 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe allergy symptoms that have lasted about a week suggest a possible allergic reaction, potentially to an environmental or food allergen. This is not a clinical diagnosis and further evaluation is needed to det...
+2026-02-20 03:08:05,210 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 03:08:05,211 [symptocare.ai] Using AI-provided medicines for Allergic Rhinitis: 2 medicines
+2026-02-20 03:08:05,211 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 03:08:05,212 [symptocare.ai]   -> Allergic Rhinitis (100% confidence)
+2026-02-20 03:08:05,220 [symptocare.ai] analyze_symptoms_ai called — symptoms=['allergy'], severity=severe
+2026-02-20 03:08:05,221 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:08:05,221 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:08:05,992 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 03:08:05,993 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99999,
+2026-02-20 03:08:05,993 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 03:08:05,994 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 03:08:06,514 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 03:08:06,514 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99999,
+2026-02-20 03:08:06,515 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 03:08:06,515 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 03:08:08,671 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 03:08:08,672 [symptocare.ai] Response: 2331 chars, finish=stop, tokens=553
+2026-02-20 03:08:08,672 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 03:08:08,672 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe allergy symptoms that have lasted about a week suggest a possible allergic reaction, potentially to an environmental or food allergen. This is not a clinical diagnosis and further evaluation is needed to det...
+2026-02-20 03:08:08,673 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 03:08:08,673 [symptocare.ai] Using AI-provided medicines for Allergic Rhinitis: 2 medicines
+2026-02-20 03:08:08,673 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 03:08:08,673 [symptocare.ai]   -> Allergic Rhinitis (100% confidence)
+2026-02-20 03:08:08,774 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 03:08:08,774 [symptocare.ai] Response: 2523 chars, finish=stop, tokens=601
+2026-02-20 03:08:08,774 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 03:08:08,775 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's severe allergy symptoms that have lasted about a week suggest a possible allergic reaction, potentially to an environmental or food allergen. This is not a clinical diagnosis and further evaluation is needed to det...
+2026-02-20 03:08:08,775 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 03:08:08,775 [symptocare.ai] Using AI-provided medicines for Allergic Rhinitis: 3 medicines
+2026-02-20 03:08:08,776 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 03:08:08,776 [symptocare.ai]   -> Allergic Rhinitis (100% confidence)
+2026-02-20 03:08:28,011 [symptocare.ai] analyze_symptoms_ai called — symptoms=['heart attack'], severity=severe
+2026-02-20 03:08:28,011 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:08:28,011 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:08:28,551 [symptocare.ai] analyze_symptoms_ai called — symptoms=['heart attack'], severity=severe
+2026-02-20 03:08:28,552 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:08:28,552 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:08:29,255 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 03:08:29,256 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99972,
+2026-02-20 03:08:29,256 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 03:08:29,256 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 03:08:29,821 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 03:08:29,822 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99972,
+2026-02-20 03:08:29,822 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 03:08:29,822 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 03:08:32,050 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 03:08:32,051 [symptocare.ai] Response: 2621 chars, finish=stop, tokens=610
+2026-02-20 03:08:32,051 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 03:08:32,051 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 95,
+  "diagnosis_summary": "The patient's report of a severe heart attack-like symptom for a few days suggests a potential acute cardiovascular event. However, this is not a clinical diagnosis and requires immediate medical evaluation. A heart attack, or myo...
+2026-02-20 03:08:32,052 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 95
+2026-02-20 03:08:32,052 [symptocare.ai] Using AI-provided medicines for Myocardial Infarction: 3 medicines
+2026-02-20 03:08:32,052 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 95.0, diseases: 1
+2026-02-20 03:08:32,052 [symptocare.ai]   -> Myocardial Infarction (100% confidence)
+2026-02-20 03:08:32,056 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 03:08:32,056 [symptocare.ai] Response: 2565 chars, finish=stop, tokens=613
+2026-02-20 03:08:32,057 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 03:08:32,057 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 95,
+  "diagnosis_summary": "The patient's report of a severe heart attack-like symptom for a few days suggests a potentially life-threatening cardiovascular condition. However, this is not a clinical diagnosis and further evaluation by a medical professional...
+2026-02-20 03:08:32,057 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 95
+2026-02-20 03:08:32,057 [symptocare.ai] Using AI-provided medicines for Acute Myocardial Infarction: 3 medicines
+2026-02-20 03:08:32,057 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 95.0, diseases: 1
+2026-02-20 03:08:32,059 [symptocare.ai]   -> Acute Myocardial Infarction (100% confidence)
+2026-02-20 03:08:32,063 [symptocare.ai] analyze_symptoms_ai called — symptoms=['heart attack'], severity=severe
+2026-02-20 03:08:32,064 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:08:32,064 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:08:32,724 [symptocare.ai] analyze_symptoms_ai called — symptoms=['heart attack'], severity=severe
+2026-02-20 03:08:32,725 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:08:32,725 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:08:33,453 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 03:08:33,453 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99967,
+2026-02-20 03:08:33,454 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 03:08:33,454 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 03:08:34,078 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 03:08:34,078 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99967,
+2026-02-20 03:08:34,079 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 03:08:34,079 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 03:08:36,302 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 03:08:36,302 [symptocare.ai] Response: 2713 chars, finish=stop, tokens=632
+2026-02-20 03:08:36,303 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 03:08:36,303 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 95,
+  "diagnosis_summary": "The patient's report of a severe heart attack-like symptom for a few days suggests a potentially life-threatening cardiovascular condition. However, this is not a clinical diagnosis and further evaluation by a medical professional...
+2026-02-20 03:08:36,303 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 95
+2026-02-20 03:08:36,304 [symptocare.ai] Using AI-provided medicines for Acute Myocardial Infarction: 3 medicines
+2026-02-20 03:08:36,304 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 95.0, diseases: 1
+2026-02-20 03:08:36,304 [symptocare.ai]   -> Acute Myocardial Infarction (100% confidence)
+2026-02-20 03:08:36,405 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 03:08:36,406 [symptocare.ai] Response: 2988 chars, finish=stop, tokens=691
+2026-02-20 03:08:36,406 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 03:08:36,407 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 95,
+  "diagnosis_summary": "The patient's report of a severe heart attack-like symptom for a few days suggests a potentially life-threatening cardiovascular condition. However, this is not a clinical diagnosis and requires immediate medical evaluation. A hea...
+2026-02-20 03:08:36,407 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 95
+2026-02-20 03:08:36,408 [symptocare.ai] Using AI-provided medicines for Myocardial Infarction: 3 medicines
+2026-02-20 03:08:36,408 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: high, score: 95.0, diseases: 1
+2026-02-20 03:08:36,408 [symptocare.ai]   -> Myocardial Infarction (100% confidence)
+2026-02-20 03:17:03,649 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:17:03,650 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:17:03,787 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:17:03,788 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:17:05,914 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:17:05,915 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:17:05,922 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:17:05,923 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:17:47,492 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:17:47,496 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:17:47,503 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:17:47,505 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:17:50,603 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:17:50,603 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:17:50,693 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:17:50,694 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:17:57,095 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:17:57,096 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:17:57,157 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:17:57,158 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:19:10,341 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:19:10,342 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:19:10,358 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:19:10,359 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:19:16,422 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:19:16,423 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:19:16,533 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:19:16,534 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:19:19,191 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:19:19,191 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:19:19,367 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:19:19,368 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:19:57,098 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:19:57,098 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:19:57,102 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:19:57,102 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:20:39,046 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:20:39,047 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:20:39,056 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 03:20:39,057 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 03:23:01,599 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 03:23:01,600 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:23:01,601 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:23:02,233 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 03:23:02,233 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:23:02,234 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:23:04,986 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 03:23:04,987 [symptocare.ai] Response: 3515 chars, finish=stop, tokens=817
+2026-02-20 03:23:04,987 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's symptoms of shortness of breath for a few days suggest a possible respiratory issue, but this is not a clinical diagnosis and should be evaluated by a healthcare professional. The moderate severity and relatively s...
+2026-02-20 03:23:04,988 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 03:23:04,989 [symptocare.ai] Using AI-provided medicines for Acute Bronchitis: 3 medicines
+2026-02-20 03:23:04,989 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: medium, score: 50.0, diseases: 1
+2026-02-20 03:23:04,990 [symptocare.ai]   -> Acute Bronchitis (100% confidence)
+2026-02-20 03:23:05,003 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 03:23:05,004 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:23:05,004 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:23:05,587 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 03:23:05,587 [symptocare.ai] Response: 3530 chars, finish=stop, tokens=831
+2026-02-20 03:23:05,589 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's symptoms of shortness of breath for a few days suggest a possible respiratory issue, but this is not a clinical diagnosis and should be evaluated by a healthcare professional. The moderate severity and relatively s...
+2026-02-20 03:23:05,589 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 03:23:05,589 [symptocare.ai] Using AI-provided medicines for Acute Bronchitis: 3 medicines
+2026-02-20 03:23:05,589 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: medium, score: 50.0, diseases: 1
+2026-02-20 03:23:05,589 [symptocare.ai]   -> Acute Bronchitis (100% confidence)
+2026-02-20 03:23:05,597 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 03:23:05,597 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 03:23:05,597 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 03:23:06,198 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 03:23:06,198 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99999,
+2026-02-20 03:23:06,199 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 03:23:06,199 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 03:23:06,716 [symptocare.ai] Groq response: HTTP 429 (model=llama-3.3-70b-versatile)
+2026-02-20 03:23:06,717 [symptocare.ai] Rate limited on llama-3.3-70b-versatile: {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kh3f2m5bfhfs0kpq9bthrgnb` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99999,
+2026-02-20 03:23:06,717 [symptocare.ai] Rate limited on llama-3.3-70b-versatile, trying next model...
+2026-02-20 03:23:06,717 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-02-20 03:23:08,899 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 03:23:08,900 [symptocare.ai] Response: 2723 chars, finish=stop, tokens=624
+2026-02-20 03:23:08,900 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 03:23:08,900 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's report of moderate shortness of breath for a few days suggests a possible respiratory issue, but the exact cause is unclear. This could be related to a variety of conditions, ranging from mild to more serious. Plea...
+2026-02-20 03:23:08,900 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 03:23:08,901 [symptocare.ai] Using AI-provided medicines for Acute Bronchitis: 2 medicines
+2026-02-20 03:23:08,901 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 03:23:08,901 [symptocare.ai]   -> Acute Bronchitis (100% confidence)
+2026-02-20 03:23:08,931 [symptocare.ai] Groq response: HTTP 200 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-02-20 03:23:08,931 [symptocare.ai] Response: 2658 chars, finish=stop, tokens=615
+2026-02-20 03:23:08,933 [symptocare.ai] Stripped markdown code fences from response
+2026-02-20 03:23:08,933 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 40,
+  "diagnosis_summary": "The patient's report of moderate shortness of breath for a few days suggests a possible respiratory issue. However, without further information, it's not possible to provide a definitive diagnosis. This analysis is not a clinica...
+2026-02-20 03:23:08,933 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 40
+2026-02-20 03:23:08,934 [symptocare.ai] Using AI-provided medicines for Acute Bronchitis: 2 medicines
+2026-02-20 03:23:08,934 [symptocare.ai] SUCCESS via meta-llama/llama-4-scout-17b-16e-instruct — risk: medium, score: 40.0, diseases: 1
+2026-02-20 03:23:08,934 [symptocare.ai]   -> Acute Bronchitis (100% confidence)
+2026-02-20 06:32:00,272 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 06:32:00,274 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 06:32:00,275 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 06:32:01,005 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 06:32:01,007 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 06:32:01,008 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 06:32:04,263 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 06:32:04,266 [symptocare.ai] Response: 3614 chars, finish=stop, tokens=833
+2026-02-20 06:32:04,266 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's symptoms of shortness of breath for a few days suggest a possible respiratory issue, but this is not a clinical diagnosis and should be evaluated by a medical professional. The moderate severity and relatively shor...
+2026-02-20 06:32:04,268 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 06:32:04,269 [symptocare.ai] Using AI-provided medicines for Acute Bronchitis: 3 medicines
+2026-02-20 06:32:04,269 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: medium, score: 50.0, diseases: 1
+2026-02-20 06:32:04,270 [symptocare.ai]   -> Acute Bronchitis (100% confidence)
+2026-02-20 06:32:04,286 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 06:32:04,287 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 06:32:04,287 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 06:32:05,036 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 06:32:05,037 [symptocare.ai] Response: 3824 chars, finish=stop, tokens=876
+2026-02-20 06:32:05,038 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's symptoms of shortness of breath for a few days suggest a possible respiratory issue, but this is not a clinical diagnosis and should be evaluated by a medical professional. The moderate severity and relatively shor...
+2026-02-20 06:32:05,040 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 06:32:05,041 [symptocare.ai] Using AI-provided medicines for Acute Bronchitis: 3 medicines
+2026-02-20 06:32:05,042 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: medium, score: 50.0, diseases: 1
+2026-02-20 06:32:05,044 [symptocare.ai]   -> Acute Bronchitis (100% confidence)
+2026-02-20 06:32:05,055 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Shortness of Breath'], severity=moderate
+2026-02-20 06:32:05,056 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 06:32:05,057 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 06:32:08,013 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 06:32:08,014 [symptocare.ai] Response: 3354 chars, finish=stop, tokens=796
+2026-02-20 06:32:08,015 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's symptoms of shortness of breath for a few days suggest a possible respiratory issue, but this is not a clinical diagnosis and should be evaluated by a healthcare professional. The moderate severity and relatively s...
+2026-02-20 06:32:08,017 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 06:32:08,017 [symptocare.ai] Using AI-provided medicines for Acute Bronchitis: 3 medicines
+2026-02-20 06:32:08,018 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: medium, score: 50.0, diseases: 1
+2026-02-20 06:32:08,018 [symptocare.ai]   -> Acute Bronchitis (100% confidence)
+2026-02-20 06:32:08,307 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 06:32:08,308 [symptocare.ai] Response: 3892 chars, finish=stop, tokens=908
+2026-02-20 06:32:08,308 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's symptoms of shortness of breath for a few days suggest a possible respiratory issue, but this is not a clinical diagnosis and a medical professional should be consulted for an accurate assessment. The moderate seve...
+2026-02-20 06:32:08,309 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 06:32:08,309 [symptocare.ai] Using AI-provided medicines for Acute Bronchitis: 3 medicines
+2026-02-20 06:32:08,309 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: medium, score: 50.0, diseases: 1
+2026-02-20 06:32:08,310 [symptocare.ai]   -> Acute Bronchitis (100% confidence)
+2026-02-20 09:11:37,530 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Blisters', 'Crusting', 'Increased redness', 'Scaling', 'Itching', 'Burning sensation', 'Skin dryness'], severity=mild
+2026-02-20 09:11:37,538 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 09:11:37,540 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 09:11:38,380 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Blisters', 'Crusting', 'Increased redness', 'Scaling', 'Itching', 'Burning sensation', 'Skin dryness'], severity=mild
+2026-02-20 09:11:38,382 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 09:11:38,382 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 09:11:41,408 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 09:11:41,411 [symptocare.ai] Response: 3572 chars, finish=stop, tokens=825
+2026-02-20 09:11:41,412 [symptocare.ai] Content preview: {
+  "risk_level": "low",
+  "risk_score": 20,
+  "diagnosis_summary": "The patient's symptoms suggest a mild skin condition, possibly Allergic Contact Dermatitis, characterized by blisters, crusting, and itching. However, this is not a clinical diagnosis and should be confirmed by a medical profession...
+2026-02-20 09:11:41,415 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: low, risk_score: 20
+2026-02-20 09:11:41,416 [symptocare.ai] Using AI-provided medicines for Allergic Contact Dermatitis: 3 medicines
+2026-02-20 09:11:41,418 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: low, score: 20.0, diseases: 1
+2026-02-20 09:11:41,419 [symptocare.ai]   -> Allergic Contact Dermatitis (100% confidence)
+2026-02-20 09:11:41,445 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Blisters', 'Crusting', 'Increased redness', 'Scaling', 'Itching', 'Burning sensation', 'Skin dryness'], severity=mild
+2026-02-20 09:11:41,446 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 09:11:41,448 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 09:11:42,244 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 09:11:42,245 [symptocare.ai] Response: 3855 chars, finish=stop, tokens=873
+2026-02-20 09:11:42,246 [symptocare.ai] Content preview: {
+  "risk_level": "low",
+  "risk_score": 20,
+  "diagnosis_summary": "The symptoms suggest a skin condition, possibly Allergic Contact Dermatitis, characterized by blisters, crusting, and increased redness. However, please note that this is not a clinical diagnosis and only a qualified medical profes...
+2026-02-20 09:11:42,247 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: low, risk_score: 20
+2026-02-20 09:11:42,248 [symptocare.ai] Using AI-provided medicines for Allergic Contact Dermatitis: 3 medicines
+2026-02-20 09:11:42,248 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: low, score: 20.0, diseases: 1
+2026-02-20 09:11:42,248 [symptocare.ai]   -> Allergic Contact Dermatitis (100% confidence)
+2026-02-20 09:11:42,262 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Blisters', 'Crusting', 'Increased redness', 'Scaling', 'Itching', 'Burning sensation', 'Skin dryness'], severity=mild
+2026-02-20 09:11:42,263 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 09:11:42,263 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 09:11:45,463 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 09:11:45,464 [symptocare.ai] Response: 3537 chars, finish=stop, tokens=826
+2026-02-20 09:11:45,465 [symptocare.ai] Content preview: {
+  "risk_level": "low",
+  "risk_score": 20,
+  "diagnosis_summary": "The symptoms suggest a skin condition, possibly Allergic Contact Dermatitis, which is a common and typically non-serious condition. However, please note that this is not a clinical diagnosis and it is always best to consult a docto...
+2026-02-20 09:11:45,465 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: low, risk_score: 20
+2026-02-20 09:11:45,466 [symptocare.ai] Using AI-provided medicines for Allergic Contact Dermatitis: 3 medicines
+2026-02-20 09:11:45,466 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: low, score: 20.0, diseases: 1
+2026-02-20 09:11:45,466 [symptocare.ai]   -> Allergic Contact Dermatitis (100% confidence)
+2026-02-20 09:11:45,780 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 09:11:45,781 [symptocare.ai] Response: 4004 chars, finish=stop, tokens=925
+2026-02-20 09:11:45,782 [symptocare.ai] Content preview: {
+  "risk_level": "low",
+  "risk_score": 20,
+  "diagnosis_summary": "The symptoms suggest a skin condition, likely Allergic Contact Dermatitis, which is a common and typically mild condition. However, please note that this is not a clinical diagnosis and it is always best to consult a doctor for an ...
+2026-02-20 09:11:45,782 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: low, risk_score: 20
+2026-02-20 09:11:45,783 [symptocare.ai] Using AI-provided medicines for Allergic Contact Dermatitis: 3 medicines
+2026-02-20 09:11:45,783 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: low, score: 20.0, diseases: 1
+2026-02-20 09:11:45,784 [symptocare.ai]   -> Allergic Contact Dermatitis (100% confidence)
+2026-02-20 09:21:47,219 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:21:47,219 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:21:47,250 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:21:47,251 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:21:49,540 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:21:49,541 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:21:49,576 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:21:49,577 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:21:58,656 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:21:58,657 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:21:58,706 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:21:58,707 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:22:07,429 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:22:07,430 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:22:07,431 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:22:07,432 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:22:14,280 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:22:14,281 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:22:14,304 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:22:14,304 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:22:32,133 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:22:32,134 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:22:32,150 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:22:32,150 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:22:40,767 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:22:40,767 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:22:40,775 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:22:40,775 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:22:46,972 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:22:46,974 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:22:46,990 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:22:46,991 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:22:54,722 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:22:54,723 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:22:54,728 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:22:54,728 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:23:12,640 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:23:12,640 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:23:12,781 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:23:12,782 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:24:14,228 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:24:14,228 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:24:14,304 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:24:14,305 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:31:36,872 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:31:36,873 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:31:36,925 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:31:36,926 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:31:39,343 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:31:39,343 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:31:39,363 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:31:39,363 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:33:04,599 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:33:04,599 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:41:25,383 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Fever'], severity=severe
+2026-02-20 09:41:25,384 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 09:41:25,385 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 09:41:26,234 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Fever'], severity=severe
+2026-02-20 09:41:26,236 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 09:41:26,238 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 09:41:29,143 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 09:41:29,144 [symptocare.ai] Response: 3254 chars, finish=stop, tokens=751
+2026-02-20 09:41:29,145 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 85,
+  "diagnosis_summary": "The patient's symptoms suggest a potentially serious infection, possibly pneumonia or another respiratory illness. Please note that this is not a clinical diagnosis and the patient should consult a doctor for a proper evaluation. ...
+2026-02-20 09:41:29,148 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 85
+2026-02-20 09:41:29,148 [symptocare.ai] Using AI-provided medicines for Pneumonia: 3 medicines
+2026-02-20 09:41:29,149 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: high, score: 85.0, diseases: 1
+2026-02-20 09:41:29,150 [symptocare.ai]   -> Pneumonia (100% confidence)
+2026-02-20 09:41:29,165 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Fever'], severity=severe
+2026-02-20 09:41:29,165 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 09:41:29,166 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 09:41:29,990 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 09:41:29,991 [symptocare.ai] Response: 4465 chars, finish=stop, tokens=1009
+2026-02-20 09:41:29,992 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 85,
+  "diagnosis_summary": "The patient's severe fever lasting more than 2 weeks suggests a potentially serious underlying condition, but this is not a clinical diagnosis and a medical professional should be consulted for an accurate diagnosis and treatment ...
+2026-02-20 09:41:29,992 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 85
+2026-02-20 09:41:29,993 [symptocare.ai] Using AI-provided medicines for Typhoid Fever: 3 medicines
+2026-02-20 09:41:29,993 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: high, score: 85.0, diseases: 1
+2026-02-20 09:41:29,994 [symptocare.ai]   -> Typhoid Fever (100% confidence)
+2026-02-20 09:41:30,007 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Fever'], severity=severe
+2026-02-20 09:41:30,008 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 09:41:30,009 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 09:41:32,851 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 09:41:32,852 [symptocare.ai] Response: 3176 chars, finish=stop, tokens=734
+2026-02-20 09:41:32,853 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 85,
+  "diagnosis_summary": "The patient's symptoms suggest a potentially serious infection, possibly pneumonia or another respiratory illness. Please note that this is not a clinical diagnosis and the patient should consult a doctor for a proper evaluation. ...
+2026-02-20 09:41:32,854 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 85
+2026-02-20 09:41:32,854 [symptocare.ai] Using AI-provided medicines for Pneumonia: 3 medicines
+2026-02-20 09:41:32,855 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: high, score: 85.0, diseases: 1
+2026-02-20 09:41:32,856 [symptocare.ai]   -> Pneumonia (100% confidence)
+2026-02-20 09:41:33,569 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 09:41:33,570 [symptocare.ai] Response: 4674 chars, finish=stop, tokens=1020
+2026-02-20 09:41:33,571 [symptocare.ai] Content preview: {
+  "risk_level": "high",
+  "risk_score": 85,
+  "diagnosis_summary": "The patient's symptoms suggest a potentially serious infection, possibly indicating a condition such as pneumonia or tuberculosis, but this is not a clinical diagnosis and only a medical professional can provide an accurate diagno...
+2026-02-20 09:41:33,572 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: high, risk_score: 85
+2026-02-20 09:41:33,572 [symptocare.ai] Using AI-provided medicines for Pneumonia: 3 medicines
+2026-02-20 09:41:33,573 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: high, score: 85.0, diseases: 1
+2026-02-20 09:41:33,573 [symptocare.ai]   -> Pneumonia (100% confidence)
+2026-02-20 09:49:56,542 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:49:56,543 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 09:53:10,309 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 09:53:10,309 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 11:51:52,737 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Nausea', 'Fatigue'], severity=moderate
+2026-02-20 11:51:52,749 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 11:51:52,751 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 11:51:53,547 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Nausea', 'Fatigue'], severity=moderate
+2026-02-20 11:51:53,547 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 11:51:53,548 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 11:51:57,787 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 11:51:57,788 [symptocare.ai] Response: 3857 chars, finish=stop, tokens=877
+2026-02-20 11:51:57,789 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's symptoms of nausea and fatigue, lasting more than 2 weeks, suggest a possible underlying condition that requires medical attention. However, please note that this is not a clinical diagnosis and only a qualified he...
+2026-02-20 11:51:57,789 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 11:51:57,790 [symptocare.ai] Using AI-provided medicines for Gastroenteritis: 3 medicines
+2026-02-20 11:51:57,790 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: medium, score: 50.0, diseases: 1
+2026-02-20 11:51:57,791 [symptocare.ai]   -> Gastroenteritis (100% confidence)
+2026-02-20 11:51:57,815 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Nausea', 'Fatigue'], severity=moderate
+2026-02-20 11:51:57,816 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 11:51:57,817 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 11:52:02,479 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 11:52:02,480 [symptocare.ai] Response: 3892 chars, finish=stop, tokens=871
+2026-02-20 11:52:02,482 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's symptoms of nausea and fatigue, lasting more than 2 weeks, suggest a possible underlying condition that requires medical attention. However, please note that this is not a clinical diagnosis and only a qualified he...
+2026-02-20 11:52:02,482 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 11:52:02,482 [symptocare.ai] Using AI-provided medicines for Chronic Fatigue Syndrome: 3 medicines
+2026-02-20 11:52:02,482 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: medium, score: 50.0, diseases: 1
+2026-02-20 11:52:02,482 [symptocare.ai]   -> Chronic Fatigue Syndrome (100% confidence)
+2026-02-20 11:52:03,575 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 11:52:03,575 [symptocare.ai] Response: 3798 chars, finish=stop, tokens=855
+2026-02-20 11:52:03,576 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's symptoms of nausea and fatigue, lasting more than 2 weeks, suggest a possible underlying condition that requires medical attention. However, please note that this is not a clinical diagnosis and only a qualified he...
+2026-02-20 11:52:03,576 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 11:52:03,577 [symptocare.ai] Using AI-provided medicines for Chronic Fatigue Syndrome: 3 medicines
+2026-02-20 11:52:03,577 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: medium, score: 50.0, diseases: 1
+2026-02-20 11:52:03,579 [symptocare.ai]   -> Chronic Fatigue Syndrome (100% confidence)
+2026-02-20 11:52:03,592 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Nausea', 'Fatigue'], severity=moderate
+2026-02-20 11:52:03,594 [symptocare.ai] GROQ_API_KEY available: True
+2026-02-20 11:52:03,594 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-02-20 11:52:07,502 [symptocare.ai] Groq response: HTTP 200 (model=llama-3.3-70b-versatile)
+2026-02-20 11:52:07,503 [symptocare.ai] Response: 3968 chars, finish=stop, tokens=900
+2026-02-20 11:52:07,503 [symptocare.ai] Content preview: {
+  "risk_level": "medium",
+  "risk_score": 50,
+  "diagnosis_summary": "The patient's symptoms of nausea and fatigue, lasting more than 2 weeks, may suggest a gastrointestinal or infectious condition, but this is not a clinical diagnosis and should be evaluated by a healthcare professional. The pati...
+2026-02-20 11:52:07,504 [symptocare.ai] Parsed JSON — raw diseases: 1, risk_level: medium, risk_score: 50
+2026-02-20 11:52:07,505 [symptocare.ai] Using AI-provided medicines for Gastroenteritis: 3 medicines
+2026-02-20 11:52:07,505 [symptocare.ai] SUCCESS via llama-3.3-70b-versatile — risk: medium, score: 50.0, diseases: 1
+2026-02-20 11:52:07,506 [symptocare.ai]   -> Gastroenteritis (100% confidence)
+2026-02-20 12:07:30,183 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:07:30,184 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile2026-02-20 12:07:30,185 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:07:30,259 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:07:30,259 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:07:30,308 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:07:30,308 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:07:32,354 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:07:32,355 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:07:32,949 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:07:32,950 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:07:33,022 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:07:33,023 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:07:33,332 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:07:33,334 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:07:33,442 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:07:33,445 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:07:37,988 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:07:37,990 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:09:17,469 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:09:17,470 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:10:14,393 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:10:14,394 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:11:01,295 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:11:01,298 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:11:01,376 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:11:01,377 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:11:01,377 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:11:01,383 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:11:01,386 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:11:01,388 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:11:02,336 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:11:02,336 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:11:09,174 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:11:09,175 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:17:16,524 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:17:16,524 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:17:16,608 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:17:16,609 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:17:16,642 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:17:16,645 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:17:16,693 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:17:16,699 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:17:17,263 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:17:17,264 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:17:18,457 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:17:18,458 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:17:19,754 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:17:19,755 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:17:19,757 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:17:19,758 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:17:19,794 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:17:19,795 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:17:20,236 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:17:20,238 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:17:21,192 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:17:21,198 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:17:23,772 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:17:23,774 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:17:24,130 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:17:24,131 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:17:24,208 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:17:24,209 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:17:24,242 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:17:24,244 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:18:03,926 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:18:03,928 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:18:03,968 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:18:03,969 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:18:03,973 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:18:03,974 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:18:03,978 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:18:03,979 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:18:03,989 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:18:03,990 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:18:04,443 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:18:04,445 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:58:31,531 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:58:31,532 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+
+2026-02-20 12:58:31,533 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile2026-02-20 12:58:31,534 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+
+2026-02-20 12:58:31,535 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 12:58:31,970 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 12:58:31,970 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:01:54,075 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:01:54,078 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:01:54,166 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:01:54,169 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:01:54,191 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:01:54,193 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:01:54,206 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:01:54,207 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:01:54,220 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:01:54,222 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:01:54,738 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:01:54,739 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:01:58,268 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:01:58,269 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:01:58,485 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:01:58,487 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:01:58,493 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:01:58,494 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:01:58,582 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:01:58,582 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:01:58,615 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:01:58,616 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:01:59,981 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:01:59,981 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:02:06,339 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:02:06,340 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:02:06,375 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:02:06,376 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:02:06,455 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:02:06,456 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:02:06,483 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:02:06,483 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:02:06,546 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:02:06,546 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:02:07,108 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:02:07,108 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:03:38,659 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:03:38,660 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:03:38,722 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:03:38,723 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+
+2026-02-20 13:03:38,723 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:03:38,802 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:03:38,803 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:03:38,832 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:03:38,833 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:03:39,231 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:03:39,233 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:05:05,223 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:05:05,223 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:05:44,928 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:05:44,929 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:51,832 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:51,833 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:51,836 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:51,837 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:51,999 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:52,000 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:52,171 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:52,177 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:52,406 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:52,407 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:52,497 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:52,498 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:52,802 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:52,806 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:54,788 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:54,789 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:54,913 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:54,913 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:55,239 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:55,239 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:55,486 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:55,488 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:55,575 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:55,575 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:55,794 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:55,795 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:56,580 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:56,580 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:57,310 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:57,310 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:57,413 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:57,414 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:06:57,555 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:06:57,555 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:07:55,734 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:07:55,735 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:07:55,792 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:07:55,793 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:07:55,817 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:07:55,818 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:07:55,823 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:07:55,823 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:07:55,825 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:07:55,825 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:07:55,926 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:07:55,927 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:07:56,508 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:07:56,515 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:07:58,270 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:07:58,270 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:07:58,361 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:07:58,361 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:07:58,361 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:07:58,362 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:07:58,420 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:07:58,421 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:07:58,475 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:07:58,475 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:07:58,489 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:07:58,490 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:07:59,182 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:07:59,182 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:25:19,564 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:25:19,567 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+202026-02-20 13:25:19,569 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+26-02-20 13:25:19,569 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:25:19,570 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:25:19,572 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:25:20,514 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:25:20,515 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:25:22,509 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:25:22,510 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:25:22,513 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:25:22,513 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:25:22,537 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:25:22,538 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:25:22,539 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:25:22,540 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:25:22,539 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:25:22,540 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+
+2026-02-20 13:25:22,540 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:25:23,367 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:25:23,367 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:26:09,177 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:26:09,178 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:26:09,191 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:26:09,193 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:26:09,240 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:26:09,241 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:26:09,246 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:26:09,246 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:26:09,252 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:26:09,253 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:26:09,256 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:26:09,257 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:26:09,632 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:26:09,633 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:26:22,376 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:26:22,377 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:26:22,424 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:26:22,424 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:26:22,424 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:26:22,425 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:26:22,459 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:26:22,459 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:26:22,490 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:26:22,490 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:26:22,576 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:26:22,576 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:26:22,860 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:26:22,860 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:27:28,693 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:27:28,693 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:27:28,710 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:27:28,710 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:27:28,755 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:27:28,758 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:27:28,763 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:27:28,763 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:27:28,767 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:27:28,769 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:27:28,781 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:27:28,782 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:27:29,116 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:27:29,117 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:29:16,415 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:29:16,416 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:30:19,078 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:30:19,083 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:30:20,959 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:30:20,960 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:30:22,905 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:30:22,906 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:38:49,785 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:38:49,786 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:39:20,038 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:39:20,039 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:41:37,028 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:41:37,029 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:41:38,980 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:41:38,982 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:42:12,784 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:42:12,786 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:42:39,918 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:42:39,919 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:42:41,779 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:42:41,781 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:42:43,612 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:42:43,614 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:47:40,498 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:47:40,499 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:47:51,736 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:47:51,737 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:48:48,764 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:48:48,765 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:48:48,764 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:48:48,766 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:48:51,084 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:48:51,085 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:48:51,092 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:48:51,094 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:51:24,215 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:51:24,218 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:51:24,263 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:51:24,264 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:51:26,359 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:51:26,362 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:51:26,363 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:51:26,364 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:51:28,183 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:51:28,184 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:51:28,183 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:51:28,184 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:51:29,941 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:51:29,942 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:51:29,967 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:51:29,968 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:52:38,610 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:52:38,612 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:52:38,618 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:52:38,619 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:52:40,795 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:52:40,796 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:52:40,831 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:52:40,831 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:52:42,500 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:52:42,501 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:52:42,528 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:52:42,530 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:53:23,229 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:53:23,229 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:53:23,229 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:53:23,232 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:54:13,045 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:54:13,048 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:54:13,127 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:54:13,127 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:54:15,329 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:54:15,330 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:54:15,352 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:54:15,352 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:54:17,198 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:54:17,198 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:54:17,204 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:54:17,205 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:54:49,432 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:54:49,436 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:54:49,443 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:54:49,444 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:54:51,434 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:54:51,435 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:54:51,462 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:54:51,463 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:54:53,424 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:54:53,424 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:54:53,474 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:54:53,477 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:55:37,546 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:55:37,547 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:55:37,547 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:55:37,549 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:55:54,427 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:55:54,428 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:55:54,479 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:55:54,480 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:56:01,284 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:56:01,285 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:56:01,284 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:56:01,286 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:56:18,231 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:56:18,231 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:56:18,240 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:56:18,243 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:56:32,894 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:56:32,896 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:56:32,897 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:56:32,898 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:57:00,963 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:57:00,964 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 13:58:13,576 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 13:58:13,576 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 14:19:24,407 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 14:19:24,408 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 14:21:51,380 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 14:21:51,381 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 14:22:52,250 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 14:22:52,251 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-02-20 14:26:46,826 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-02-20 14:26:46,827 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-03-01 10:16:59,274 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-03-01 10:16:59,275 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-06-23 08:17:45,272 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-06-23 08:17:45,273 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-06-23 08:18:03,979 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-06-23 08:18:03,979 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-06-23 08:18:07,620 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-06-23 08:18:07,620 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile

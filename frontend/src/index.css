@@ -1,0 +1,225 @@
+/* Tailwind base styles and custom animation config */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom animations */
+@layer utilities {
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  .animate-gradient {
+    animation: gradient 8s ease infinite;
+    background-size: 200% 200%;
+  }
+  .animate-glow {
+    animation: glow 3s ease-in-out infinite;
+    box-shadow: 0 0 32px 0 #2563EB66, 0 0 64px 0 #10B98166;
+  }
+  .animate-slideUp {
+    animation: slideUp 1s both;
+  }
+  .animate-slideIn {
+    animation: slideIn 0.7s cubic-bezier(0.4,0,0.2,1) both;
+  }
+  .animate-fadeIn {
+    animation: fadeIn 1s both;
+  }
+  .animate-bounce {
+    animation: bounce 1s infinite;
+  }
+  .animate-shake {
+    animation: shake 0.5s ease-in-out;
+  }
+  .animate-chipBounce {
+    animation: chipBounce 0.35s ease-out both;
+  }
+  .animate-pulse-slow {
+    animation: pulseSlow 2.5s ease-in-out infinite;
+  }
+  .animate-spin-slow {
+    animation: spin 4s linear infinite;
+  }
+  .animate-heartbeat {
+    animation: heartbeat 1.5s ease-in-out infinite;
+  }
+  .animate-checkDraw {
+    animation: checkDraw 0.5s ease-out both;
+  }
+  .animate-particle {
+    animation: particleFloat 10s ease-in-out infinite;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 32px 0 rgba(37,99,235,0.4), 0 0 64px 0 rgba(16,185,129,0.4); }
+  50% { box-shadow: 0 0 48px 0 rgba(37,99,235,0.6), 0 0 96px 0 rgba(16,185,129,0.6); }
+}
+@keyframes slideUp {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideIn {
+  0% { opacity: 0; transform: translateX(-30px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+@keyframes chipBounce {
+  0% { transform: scale(0.8); opacity: 0; }
+  60% { transform: scale(1.08); }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes pulseSlow {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(37,99,235,0.3); }
+  50% { opacity: 0.92; box-shadow: 0 0 16px 4px rgba(37,99,235,0.2); }
+}
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  15% { transform: scale(1.15); }
+  30% { transform: scale(1); }
+  45% { transform: scale(1.1); }
+}
+@keyframes checkDraw {
+  0% { opacity: 0; transform: scale(0.5) rotate(-10deg); }
+  60% { transform: scale(1.15) rotate(0deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+@keyframes particleFloat {
+  0% { transform: translateY(0) translateX(0); opacity: 0; }
+  10% { opacity: 0.6; }
+  90% { opacity: 0.3; }
+  100% { transform: translateY(-100vh) translateX(20px); opacity: 0; }
+}
+
+/* Slider glow thumb */
+input[type="range"].slider-glow::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563EB, #10B981);
+  cursor: pointer;
+  box-shadow: 0 0 12px 2px rgba(37,99,235,0.45);
+  border: 3px solid white;
+  transition: box-shadow 0.3s, transform 0.2s;
+}
+input[type="range"].slider-glow::-webkit-slider-thumb:hover {
+  box-shadow: 0 0 20px 4px rgba(37,99,235,0.6);
+  transform: scale(1.15);
+}
+input[type="range"].slider-glow::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563EB, #10B981);
+  cursor: pointer;
+  box-shadow: 0 0 12px 2px rgba(37,99,235,0.45);
+  border: 3px solid white;
+}
+
+/* Risk pulse animation */
+@keyframes riskPulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+.animate-riskPulse {
+  animation: riskPulse 0.6s ease-in-out 1;
+}
+
+/* Tech card icon bounce */
+@keyframes techBounce {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.15); }
+  70%  { transform: scale(0.95); }
+  100% { transform: scale(1); }
+}
+.animate-techBounce {
+  animation: techBounce 0.5s ease-out 1 both;
+}
+
+/* Chatbot highlight ring — draws attention on first visit */
+@keyframes chatHighlightRing {
+  0%   { box-shadow: 0 0 0 0 rgba(244,63,94,0.7), 0 0 0 0 rgba(249,115,22,0.5); }
+  50%  { box-shadow: 0 0 0 14px rgba(244,63,94,0), 0 0 0 8px rgba(249,115,22,0); }
+  100% { box-shadow: 0 0 0 0 rgba(244,63,94,0.7), 0 0 0 0 rgba(249,115,22,0.5); }
+}
+.chatbot-highlight-ring {
+  animation: chatHighlightRing 1.2s ease-out infinite;
+}
+
+/* Chatbot periodic tooltip pop-in */
+@keyframes tooltipPop {
+  0%   { opacity: 0; transform: translateY(10px) scale(0.9); }
+  40%  { opacity: 1; transform: translateY(-4px) scale(1.03); }
+  60%  { transform: translateY(2px) scale(0.98); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+.chatbot-tooltip-pop {
+  animation: tooltipPop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+/* Chatbot wave hand emoji */
+@keyframes waveHand {
+  0%   { transform: rotate(0deg); }
+  15%  { transform: rotate(14deg); }
+  30%  { transform: rotate(-8deg); }
+  45%  { transform: rotate(14deg); }
+  60%  { transform: rotate(-4deg); }
+  75%  { transform: rotate(10deg); }
+  100% { transform: rotate(0deg); }
+}
+.chatbot-wave-hand {
+  animation: waveHand 1s ease-in-out infinite;
+  display: inline-block;
+  transform-origin: 70% 70%;
+}
+
+/* Chatbot bubble wiggle */
+@keyframes bubbleWiggle {
+  0%   { transform: scale(1) rotate(0deg); }
+  10%  { transform: scale(1.1) rotate(-5deg); }
+  20%  { transform: scale(1.1) rotate(5deg); }
+  30%  { transform: scale(1.1) rotate(-5deg); }
+  40%  { transform: scale(1.1) rotate(5deg); }
+  50%  { transform: scale(1.05) rotate(-3deg); }
+  60%  { transform: scale(1.05) rotate(3deg); }
+  70%  { transform: scale(1) rotate(0deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+.chatbot-wiggle {
+  animation: bubbleWiggle 1s ease-in-out;
+}
+
+/* Ethics icon soft pulse */
+@keyframes ethicsPulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.12); opacity: 0.85; }
+}
+.animate-ethicsPulse {
+  animation: ethicsPulse 0.6s ease-in-out 1 both;
+}
