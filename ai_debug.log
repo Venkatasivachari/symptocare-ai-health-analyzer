@@ -1962,3 +1962,135 @@
 2026-06-23 08:18:03,979 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
 2026-06-23 08:18:07,620 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
 2026-06-23 08:18:07,620 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-07-15 09:08:51,551 [symptocare.ai] GROQ_API_KEY loaded: YES (len=22)
+2026-07-15 09:08:51,551 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-07-15 09:08:59,916 [symptocare.ai] GROQ_API_KEY loaded: YES (len=22)
+2026-07-15 09:08:59,916 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-07-15 10:11:12,187 [symptocare.ai] GROQ_API_KEY loaded: YES (len=22)
+2026-07-15 10:11:12,187 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-07-15 10:14:26,412 [symptocare.ai] GROQ_API_KEY loaded: YES (len=22)
+2026-07-15 10:14:26,419 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-07-15 10:14:53,285 [symptocare.ai] GROQ_API_KEY loaded: YES (len=22)
+2026-07-15 10:14:53,292 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-08-02 13:40:16,477 [symptocare.ai] GROQ_API_KEY loaded: YES (len=22)
+2026-08-02 13:40:16,480 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-08-02 13:46:16,890 [symptocare.ai] GROQ_API_KEY loaded: YES (len=22)
+2026-08-02 13:46:16,891 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-08-02 13:53:00,392 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Chest Pain'], severity=moderate
+2026-08-02 13:53:00,393 [symptocare.ai] GROQ_API_KEY available: True
+2026-08-02 13:53:00,397 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-08-02 13:53:01,761 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Chest Pain'], severity=moderate
+2026-08-02 13:53:01,764 [symptocare.ai] GROQ_API_KEY available: True
+2026-08-02 13:53:01,767 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-08-02 13:53:03,099 [symptocare.ai] Groq response: HTTP 401 (model=llama-3.3-70b-versatile)
+2026-08-02 13:53:03,100 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:03,101 [symptocare.ai] Model llama-3.3-70b-versatile failed: HTTP 401
+2026-08-02 13:53:03,102 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-08-02 13:53:04,424 [symptocare.ai] Groq response: HTTP 401 (model=llama-3.3-70b-versatile)
+2026-08-02 13:53:04,428 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:04,429 [symptocare.ai] Model llama-3.3-70b-versatile failed: HTTP 401
+2026-08-02 13:53:04,431 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-08-02 13:53:05,987 [symptocare.ai] Groq response: HTTP 401 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-08-02 13:53:05,990 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:05,992 [symptocare.ai] Model meta-llama/llama-4-scout-17b-16e-instruct failed: HTTP 401
+2026-08-02 13:53:05,993 [symptocare.ai] Calling Groq API — model=llama-3.1-8b-instant, max_tokens=4096
+2026-08-02 13:53:07,282 [symptocare.ai] Groq response: HTTP 401 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-08-02 13:53:07,283 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:07,285 [symptocare.ai] Model meta-llama/llama-4-scout-17b-16e-instruct failed: HTTP 401
+2026-08-02 13:53:07,285 [symptocare.ai] Calling Groq API — model=llama-3.1-8b-instant, max_tokens=4096
+2026-08-02 13:53:09,262 [symptocare.ai] Groq response: HTTP 401 (model=llama-3.1-8b-instant)
+2026-08-02 13:53:09,264 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:09,265 [symptocare.ai] Model llama-3.1-8b-instant failed: HTTP 401
+2026-08-02 13:53:09,267 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-maverick-17b-128e-instruct, max_tokens=4096
+2026-08-02 13:53:10,947 [symptocare.ai] Groq response: HTTP 401 (model=llama-3.1-8b-instant)
+2026-08-02 13:53:10,950 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:10,953 [symptocare.ai] Model llama-3.1-8b-instant failed: HTTP 401
+2026-08-02 13:53:10,954 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-maverick-17b-128e-instruct, max_tokens=4096
+2026-08-02 13:53:12,391 [symptocare.ai] Groq response: HTTP 401 (model=meta-llama/llama-4-maverick-17b-128e-instruct)
+2026-08-02 13:53:12,393 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:12,394 [symptocare.ai] Model meta-llama/llama-4-maverick-17b-128e-instruct failed: HTTP 401
+2026-08-02 13:53:12,396 [symptocare.ai] All AI models failed — falling back to rule-based engine
+2026-08-02 13:53:12,789 [symptocare.ai] Groq response: HTTP 401 (model=meta-llama/llama-4-maverick-17b-128e-instruct)
+2026-08-02 13:53:12,796 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:12,808 [symptocare.ai] Model meta-llama/llama-4-maverick-17b-128e-instruct failed: HTTP 401
+2026-08-02 13:53:12,828 [symptocare.ai] All AI models failed — falling back to rule-based engine
+2026-08-02 13:53:13,349 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Chest Pain'], severity=moderate
+2026-08-02 13:53:13,355 [symptocare.ai] GROQ_API_KEY available: True
+2026-08-02 13:53:13,391 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-08-02 13:53:15,322 [symptocare.ai] analyze_symptoms_ai called — symptoms=['Chest Pain'], severity=moderate
+2026-08-02 13:53:15,323 [symptocare.ai] GROQ_API_KEY available: True
+2026-08-02 13:53:15,325 [symptocare.ai] Calling Groq API — model=llama-3.3-70b-versatile, max_tokens=4096
+2026-08-02 13:53:17,117 [symptocare.ai] Groq response: HTTP 401 (model=llama-3.3-70b-versatile)
+2026-08-02 13:53:17,120 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:17,123 [symptocare.ai] Model llama-3.3-70b-versatile failed: HTTP 401
+2026-08-02 13:53:17,124 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-08-02 13:53:18,935 [symptocare.ai] Groq response: HTTP 401 (model=llama-3.3-70b-versatile)
+2026-08-02 13:53:18,939 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:18,940 [symptocare.ai] Model llama-3.3-70b-versatile failed: HTTP 401
+2026-08-02 13:53:18,942 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-scout-17b-16e-instruct, max_tokens=4096
+2026-08-02 13:53:20,773 [symptocare.ai] Groq response: HTTP 401 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-08-02 13:53:20,776 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:20,777 [symptocare.ai] Model meta-llama/llama-4-scout-17b-16e-instruct failed: HTTP 401
+2026-08-02 13:53:20,779 [symptocare.ai] Calling Groq API — model=llama-3.1-8b-instant, max_tokens=4096
+2026-08-02 13:53:22,040 [symptocare.ai] Groq response: HTTP 401 (model=meta-llama/llama-4-scout-17b-16e-instruct)
+2026-08-02 13:53:22,042 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:22,045 [symptocare.ai] Model meta-llama/llama-4-scout-17b-16e-instruct failed: HTTP 401
+2026-08-02 13:53:22,046 [symptocare.ai] Calling Groq API — model=llama-3.1-8b-instant, max_tokens=4096
+2026-08-02 13:53:23,427 [symptocare.ai] Groq response: HTTP 401 (model=llama-3.1-8b-instant)
+2026-08-02 13:53:23,431 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:23,433 [symptocare.ai] Model llama-3.1-8b-instant failed: HTTP 401
+2026-08-02 13:53:23,434 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-maverick-17b-128e-instruct, max_tokens=4096
+2026-08-02 13:53:24,768 [symptocare.ai] Groq response: HTTP 401 (model=llama-3.1-8b-instant)
+2026-08-02 13:53:24,770 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:24,771 [symptocare.ai] Model llama-3.1-8b-instant failed: HTTP 401
+2026-08-02 13:53:24,773 [symptocare.ai] Calling Groq API — model=meta-llama/llama-4-maverick-17b-128e-instruct, max_tokens=4096
+2026-08-02 13:53:26,188 [symptocare.ai] Groq response: HTTP 401 (model=meta-llama/llama-4-maverick-17b-128e-instruct)
+2026-08-02 13:53:26,189 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:26,190 [symptocare.ai] Model meta-llama/llama-4-maverick-17b-128e-instruct failed: HTTP 401
+2026-08-02 13:53:26,191 [symptocare.ai] All AI models failed — falling back to rule-based engine
+2026-08-02 13:53:26,444 [symptocare.ai] Groq response: HTTP 401 (model=meta-llama/llama-4-maverick-17b-128e-instruct)
+2026-08-02 13:53:26,447 [symptocare.ai] Groq API error: HTTP 401 — {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-08-02 13:53:26,448 [symptocare.ai] Model meta-llama/llama-4-maverick-17b-128e-instruct failed: HTTP 401
+2026-08-02 13:53:26,453 [symptocare.ai] All AI models failed — falling back to rule-based engine
+2026-08-02 14:06:55,972 [symptocare.ai] GROQ_API_KEY loaded: YES (len=22)
+2026-08-02 14:06:55,989 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-08-02 14:37:23,818 [symptocare.ai] GROQ_API_KEY loaded: YES (len=22)
+2026-08-02 14:37:23,819 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-08-02 14:38:36,490 [symptocare.ai] GROQ_API_KEY loaded: YES (len=22)
+2026-08-02 14:38:36,490 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-08-02 14:44:51,407 [symptocare.ai] GROQ_API_KEY loaded: YES (len=22)
+2026-08-02 14:44:51,408 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-08-02 14:45:04,790 [symptocare.ai] GROQ_API_KEY loaded: YES (len=22)
+2026-08-02 14:45:04,790 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-08-02 14:46:20,105 [symptocare.ai] GROQ_API_KEY loaded: YES (len=22)
+2026-08-02 14:46:20,106 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-08-02 14:46:25,990 [symptocare.ai] GROQ_API_KEY loaded: YES (len=22)
+2026-08-02 14:46:25,990 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-08-02 14:46:33,387 [symptocare.ai] GROQ_API_KEY loaded: YES (len=22)
+2026-08-02 14:46:33,387 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-08-02 14:52:43,191 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-08-02 14:52:43,191 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-08-02 14:55:23,311 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-08-02 14:55:23,312 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-08-02 14:55:40,331 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-08-02 14:55:40,331 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-08-02 14:55:57,640 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-08-02 14:55:57,640 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
+2026-08-02 15:11:20,549 [symptocare.ai] GROQ_API_KEY loaded: YES (len=56)
+2026-08-02 15:11:20,549 [symptocare.ai] GROQ_MODEL: llama-3.3-70b-versatile
