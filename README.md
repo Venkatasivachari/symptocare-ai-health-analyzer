@@ -209,9 +209,9 @@ npm start
 
 ## 📄 License
 
-This project is licensed under the MIT License — see the [LICENSE](https://github.com/Venkatasivachari/symptocare-ai-health-analyzer/blob/main/LICENSE) file for details.
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
-📧 **Contact:** [chandudevarinti72@gmail.com](mailto:chandudevarinti72@gmail.com)
+📧 **Contact:** [sivachari8919@gmail.com](mailto:sivachari8919@gmail.com)
 
 ---
 
