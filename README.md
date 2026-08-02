@@ -27,10 +27,10 @@ Patients often struggle to understand the seriousness of their symptoms and whet
 ## ✨ Features
 
 ### 🎯 Quick Links
-- **🚨 NEW: Real-Time Emergency Mode** — [Complete Guide](REALTIME_EMERGENCY_MODE.md)
-- **10+ Advanced Features** — [Full Feature Showcase](ADVANCED_FEATURES_GUIDE.md)
-- **Project Status** — [Current Status Report](PROJECT_STATUS.md)
-- **All Features** — [Implementation Guide](FEATURE_IMPLEMENTATION_GUIDE.md)
+- **🚨 NEW: Real-Time Emergency Mode** — implemented in the `frontend/src` and `backend/routes` code
+- **Hospital Finder** — built into the API and UI
+- **Medicine & Pharmacy Locator** — built into the API and UI
+- **Project Status** — maintained in this README for the current project structure
 
 ### Core Features
 - **3-Step Symptom Analysis Flow** — Intuitive input → animated AI processing → comprehensive results
