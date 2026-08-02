@@ -2,6 +2,8 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from "react"
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import api from "./api";
 
+const API_BASE = process.env.REACT_APP_API_URL || "http://localhost:8000";
+
 const COUNTDOWN_SECONDS = 5;
 
 const DEFAULT_EMERGENCY_MAP = {
@@ -41,6 +43,7 @@ export default function EmergencyMode() {
   const [verifyStatus, setVerifyStatus] = useState("");
 
   const locationWatchIdRef = useRef(null);
+  const sessionIdRef = useRef(null);
   const refreshTimerRef = useRef(null);
   const countdownTimerRef = useRef(null);
   const lastLogRef = useRef(0);
@@ -106,21 +109,26 @@ export default function EmergencyMode() {
 
   // Connect WebSocket for real-time location streaming
   const connectWebSocket = (initialLocation) => {
+    const clientId = sessionIdRef.current;
+    if (!clientId) {
+      console.warn("WebSocket skipped: no emergency session ID available.");
+      return;
+    }
+
     try {
-      const clientId = `emergency_${Date.now()}`;
-      const wsUrl = `ws://localhost:8000/api/emergency/ws/${clientId}`;
-      
+      const wsHost = API_BASE.replace(/^http/, "ws");
+      const wsUrl = `${wsHost}/api/emergency/ws/${clientId}`;
       websocketRef.current = new WebSocket(wsUrl);
 
       websocketRef.current.onopen = () => {
         console.log("✅ WebSocket connected for real-time tracking");
-        
-        // Wait for connection to be fully ready
+        setStatus("WebSocket connected — streaming live location.");
+
         setTimeout(() => {
           if (websocketRef.current && websocketRef.current.readyState === WebSocket.OPEN) {
             websocketRef.current.send(JSON.stringify({
               type: "location_update",
-              location: initialLocation
+              location: initialLocation,
             }));
           }
         }, 100);
@@ -130,12 +138,17 @@ export default function EmergencyMode() {
         try {
           const data = JSON.parse(event.data);
           console.log("📡 WebSocket message:", data);
-          
-          if (data.type === "dispatch_update" && data.hospital) {
-            setDispatchedHospital(data.hospital);
-            setStatus(`🚑 Ambulance dispatched from ${data.hospital.name}`);
-          } else if (data.type === "status_update") {
-            setStatus(data.message || "Emergency active");
+
+          if (data.type === "location_update" && data.hospitals) {
+            setNearestHospitals(data.hospitals || []);
+          }
+
+          if (data.type === "dispatch_confirmed") {
+            setStatus("🚑 Ambulance Dispatched!");
+          }
+
+          if (data.type === "emergency_ended") {
+            setStatus("Emergency session ended.");
           }
         } catch (e) {
           console.error("WebSocket parse error:", e);
@@ -144,6 +157,7 @@ export default function EmergencyMode() {
 
       websocketRef.current.onerror = (error) => {
         console.error("❌ WebSocket error:", error);
+        setStatus("WebSocket connection error.");
       };
 
       websocketRef.current.onclose = () => {
@@ -151,6 +165,7 @@ export default function EmergencyMode() {
       };
     } catch (error) {
       console.error("WebSocket connection failed:", error);
+      setStatus("Failed to connect real-time stream.");
     }
   };
 
@@ -162,7 +177,7 @@ export default function EmergencyMode() {
     }
 
     try {
-      const response = await fetch("http://localhost:8000/api/emergency/dispatch", {
+      const response = await fetch(`${API_BASE}/api/emergency/dispatch`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -176,8 +191,13 @@ export default function EmergencyMode() {
 
       if (response.ok) {
         const data = await response.json();
-        setDispatchedHospital(data.hospital);
-        setStatus(`🚑 Dispatched! Ambulance from ${data.hospital.name} on the way (${data.hospital.distance.toFixed(2)}km)`);
+        const hospital = data.nearest_hospitals?.[0] || null;
+        setDispatchedHospital(hospital);
+        if (hospital) {
+          setStatus(`🚑 Dispatched! Ambulance from ${hospital.name} on the way (${hospital.distance_km?.toFixed(2) ?? "?"}km)`);
+        } else {
+          setStatus("🚑 Dispatched! Waiting for hospital assignment.");
+        }
         playSosTone();
       } else {
         setStatus("Unable to dispatch emergency");
@@ -198,7 +218,7 @@ export default function EmergencyMode() {
 
     try {
       const response = await fetch(
-        `http://127.0.0.1:8000/api/hospitals/emergency?latitude=${locationToUse.latitude}&longitude=${locationToUse.longitude}`,
+        `${API_BASE}/api/hospitals/emergency?latitude=${locationToUse.latitude}&longitude=${locationToUse.longitude}`,
         {
           headers: {
             Authorization: `Bearer ${localStorage.getItem("symptocare_token")}`,
@@ -261,7 +281,7 @@ export default function EmergencyMode() {
 
       // Get initial location and connect WebSocket
       navigator.geolocation.getCurrentPosition(
-        (position) => {
+        async (position) => {
           const initialLocation = {
             latitude: position.coords.latitude,
             longitude: position.coords.longitude,
@@ -269,13 +289,37 @@ export default function EmergencyMode() {
             speed_mps: position.coords.speed,
             heading_deg: position.coords.heading,
           };
-          
+
           setUserLocation(initialLocation);
-          connectWebSocket(initialLocation);
           fetchEmergencyFacilities(initialLocation);
+
+          try {
+            const response = await fetch(`${API_BASE}/api/emergency/start`, {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+                ...(localStorage.getItem("symptocare_token") ? { Authorization: `Bearer ${localStorage.getItem("symptocare_token")}` } : {}),
+              },
+              body: JSON.stringify({ location: initialLocation, symptoms: triageSummary || "" }),
+            });
+
+            if (response.ok) {
+              const data = await response.json();
+              sessionIdRef.current = data.session_id;
+              connectWebSocket(initialLocation);
+            } else {
+              const errorData = await response.json().catch(() => ({}));
+              console.error("Emergency start failed", response.status, errorData);
+              setStatus("Unable to begin emergency session. Please try again.");
+            }
+          } catch (error) {
+            console.error("Start emergency session request failed:", error);
+            setStatus("Unable to begin emergency session. Please try again.");
+          }
         },
         (error) => {
           console.error("Initial location error:", error);
+          setStatus("Unable to access live location. Please allow GPS.");
         }
       );
 

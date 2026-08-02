@@ -10,13 +10,19 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 # Load .env from backend directory
-load_dotenv(Path(__file__).parent / ".env")
+load_dotenv(Path(__file__).parent / ".env", override=True)
 
 # ─── Configuration ──────────────────────────────────────────
 
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
+
+def _is_placeholder_api_key(key: str) -> bool:
+    if not key:
+        return True
+    clean = key.strip().lower()
+    return clean == "" or clean.startswith("your_") or clean.endswith("_key")
 
 # ─── System Prompt ──────────────────────────────────────────
 
@@ -54,10 +60,10 @@ async def chat_with_groq(
     Send a message to Groq and get a response.
     Uses OpenAI-compatible API format.
     """
-    if not GROQ_API_KEY:
+    if _is_placeholder_api_key(GROQ_API_KEY):
         return {
             "reply": None,
-            "error": "Groq API key not configured. Please set the GROQ_API_KEY environment variable.",
+            "error": "Groq API key not configured. Please set a valid GROQ_API_KEY in backend/.env or environment variables.",
         }
 
     # Build messages array (OpenAI format)

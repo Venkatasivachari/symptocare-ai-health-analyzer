@@ -53,10 +53,11 @@ async def send_message(request: ChatRequest):
 @router.get("/status")
 async def chat_status():
     """Check if the chatbot is configured and ready."""
-    from ..chatbot import GROQ_API_KEY, GROQ_MODEL
+    from ..chatbot import GROQ_API_KEY, GROQ_MODEL, _is_placeholder_api_key
+    valid_key = bool(GROQ_API_KEY) and not _is_placeholder_api_key(GROQ_API_KEY)
     return {
-        "configured": bool(GROQ_API_KEY),
+        "configured": valid_key,
         "model": GROQ_MODEL,
         "provider": "groq",
-        "status": "ready" if GROQ_API_KEY else "api_key_missing",
+        "status": "ready" if valid_key else "api_key_missing",
     }

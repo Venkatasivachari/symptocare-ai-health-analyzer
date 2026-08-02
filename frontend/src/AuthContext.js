@@ -17,18 +17,26 @@ export function AuthProvider({ children }) {
     }
   });
 
-  // Validate token on mount — auto-logout if token is stale/invalid
   useEffect(() => {
     const token = localStorage.getItem("symptocare_token");
-    if (token && user) {
-      authAPI.getProfile().catch(() => {
-        // Token is invalid or expired — clear everything
-        authAPI.logout();
-        setUser(null);
-      });
+    if (!token) {
+      authAPI.logout();
+      setUser(null);
+      return;
     }
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+
+    if (!user) {
+      authAPI.getProfile()
+        .then((profile) => {
+          setUser(profile);
+          localStorage.setItem("symptocare_user", JSON.stringify(profile));
+        })
+        .catch(() => {
+          authAPI.logout();
+          setUser(null);
+        });
+    }
+  }, [user]);
 
   const login = useCallback(async (email, password) => {
     const data = await authAPI.login(email, password);

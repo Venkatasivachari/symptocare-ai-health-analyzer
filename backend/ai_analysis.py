@@ -32,11 +32,18 @@ if not logger.handlers:
     logger.addHandler(_fh)
 
 # Load .env from backend directory
-load_dotenv(Path(__file__).parent / ".env")
+load_dotenv(Path(__file__).parent / ".env", override=True)
 
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
+
+# Treat common placeholder values as missing configuration
+def _is_placeholder_api_key(key: str) -> bool:
+    if not key:
+        return True
+    clean = key.strip().lower()
+    return clean == "" or clean.startswith("your_") or clean.endswith("_key")
 
 # Fallback model chain — if primary model hits rate limit, try these in order
 FALLBACK_MODELS = [
@@ -321,10 +328,11 @@ async def analyze_symptoms_ai(
     Falls back to rule-based engine only if all models fail.
     """
     logger.info(f"analyze_symptoms_ai called — symptoms={symptoms}, severity={severity}")
-    logger.info(f"GROQ_API_KEY available: {bool(GROQ_API_KEY)}")
+    groq_key_available = not _is_placeholder_api_key(GROQ_API_KEY)
+    logger.info(f"GROQ_API_KEY available: {groq_key_available}")
 
-    if not GROQ_API_KEY:
-        logger.warning("No GROQ_API_KEY — falling back to rule-based engine")
+    if not groq_key_available:
+        logger.warning("No valid GROQ_API_KEY — falling back to rule-based engine")
         from .analysis_engine import analyze_symptoms
         return analyze_symptoms(symptoms, severity, duration, conditions, additional_notes)
 

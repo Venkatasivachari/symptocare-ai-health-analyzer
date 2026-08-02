@@ -11,6 +11,7 @@ import asyncio
 import json
 import os
 import re
+import random
 from pydantic import BaseModel
 
 from ..database import get_db
@@ -47,6 +48,18 @@ EMERGENCY_SESSIONS: Dict[int, Dict] = {}
 CONNECTED_CLIENTS: Dict[int, set] = {}
 
 
+def generate_session_id() -> int:
+    return random.randint(100000, 999999)
+
+
+def resolve_session_id(user: Optional[User], session_id: Optional[int] = None) -> int:
+    if user:
+        return user.id
+    if session_id is not None:
+        return session_id
+    return GUEST_USER_ID
+
+
 # ──── Pydantic Models ────────────────────────────────────────
 
 class LocationData(BaseModel):
@@ -59,6 +72,7 @@ class LocationData(BaseModel):
 class EmergencyStartRequest(BaseModel):
     location: LocationData
     symptoms: Optional[str] = ""
+    session_id: Optional[int] = None
 
 
 class EmergencyDispatcher:
@@ -106,7 +120,7 @@ class EmergencyDispatcher:
         hospitals = HospitalFinder.find_nearby(
             user_lat=location["latitude"],
             user_lon=location["longitude"],
-            radius_km=5.0,
+            radius_km=10.0,
             emergency_only=True
         )
         
@@ -138,7 +152,7 @@ async def start_emergency(
     user: Optional[User] = Depends(get_optional_user)
 ):
     """Start an emergency session with live location"""
-    user_id = user.id if user else GUEST_USER_ID
+    session_id = resolve_session_id(user, request.session_id or generate_session_id())
     location = {
         "latitude": request.location.latitude,
         "longitude": request.location.longitude,
@@ -147,13 +161,13 @@ async def start_emergency(
     }
     
     session = await EmergencyDispatcher.start_emergency_session(
-        user_id,
+        session_id,
         location,
         request.symptoms
     )
     return {
         "status": "ACTIVE",
-        "session_id": user_id,
+        "session_id": session_id,
         "message": "Emergency session started. Sharing live location with responders.",
         "data": session
     }
@@ -161,16 +175,17 @@ async def start_emergency(
 
 @router.post("/dispatch")
 async def dispatch_emergency(
+    session_id: Optional[int] = Query(None),
     user: Optional[User] = Depends(get_optional_user)
 ):
     """Dispatch emergency to nearest hospitals and responders"""
-    user_id = user.id if user else GUEST_USER_ID
-    dispatched = await EmergencyDispatcher.dispatch_emergency(user_id)
+    session_key = resolve_session_id(user, session_id)
+    dispatched = await EmergencyDispatcher.dispatch_emergency(session_key)
     
     if not dispatched:
         raise HTTPException(status_code=404, detail="No active emergency session")
     
-    session = EMERGENCY_SESSIONS.get(user_id)
+    session = EMERGENCY_SESSIONS.get(session_key)
     return {
         "status": "DISPATCHED",
         "dispatch_time": datetime.now().isoformat(),
@@ -180,13 +195,16 @@ async def dispatch_emergency(
 
 
 @router.get("/status")
-async def get_emergency_status(user: Optional[User] = Depends(get_optional_user)):
+async def get_emergency_status(
+    session_id: Optional[int] = Query(None),
+    user: Optional[User] = Depends(get_optional_user)
+):
     """Get current emergency session status"""
-    user_id = user.id if user else GUEST_USER_ID
-    if user_id not in EMERGENCY_SESSIONS:
+    session_key = resolve_session_id(user, session_id)
+    if session_key not in EMERGENCY_SESSIONS:
         raise HTTPException(status_code=404, detail="No active emergency session")
     
-    session = EMERGENCY_SESSIONS[user_id]
+    session = EMERGENCY_SESSIONS[session_key]
     return {
         "status": session["status"],
         "duration_seconds": (datetime.now() - session["start_time"]).total_seconds(),
@@ -202,10 +220,11 @@ async def update_emergency_location(
     latitude: float = Query(...),
     longitude: float = Query(...),
     accuracy: float = Query(0),
+    session_id: Optional[int] = Query(None),
     user: Optional[User] = Depends(get_optional_user)
 ):
     """Update live location during emergency"""
-    user_id = user.id if user else GUEST_USER_ID
+    session_key = resolve_session_id(user, session_id)
     location = {
         "latitude": latitude,
         "longitude": longitude,
@@ -213,14 +232,14 @@ async def update_emergency_location(
         "timestamp": datetime.now().isoformat()
     }
     
-    session = await EmergencyDispatcher.update_location(user_id, location)
+    session = await EmergencyDispatcher.update_location(session_key, location)
     
     if not session:
         raise HTTPException(status_code=404, detail="No active emergency session")
     
     # Broadcast to connected clients
-    if user_id in CONNECTED_CLIENTS:
-        for client in CONNECTED_CLIENTS[user_id]:
+    if session_key in CONNECTED_CLIENTS:
+        for client in list(CONNECTED_CLIENTS[session_key]):
             try:
                 await client.send_json({
                     "type": "location_update",
@@ -238,10 +257,13 @@ async def update_emergency_location(
 
 
 @router.post("/end")
-async def end_emergency(user: Optional[User] = Depends(get_optional_user)):
+async def end_emergency(
+    session_id: Optional[int] = Query(None),
+    user: Optional[User] = Depends(get_optional_user)
+):
     """End active emergency session"""
-    user_id = user.id if user else GUEST_USER_ID
-    session = await EmergencyDispatcher.end_emergency(user_id)
+    session_key = resolve_session_id(user, session_id)
+    session = await EmergencyDispatcher.end_emergency(session_key)
     
     if not session:
         raise HTTPException(status_code=404, detail="No active emergency session")

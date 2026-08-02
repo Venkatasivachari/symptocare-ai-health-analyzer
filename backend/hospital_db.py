@@ -245,8 +245,14 @@ class HospitalFinder:
         results = []
         for hospital in hospitals_to_search:
             # Emergency filter
-            if emergency_only and not hospital.get("emergency", False):
-                continue
+            if emergency_only:
+                emergency_flag = hospital.get("emergency")
+                if emergency_flag is False:
+                    continue
+                if emergency_flag is None:
+                    # Assume hospitals and clinics are emergency-capable unless explicitly marked otherwise
+                    if hospital.get("type", "").lower() not in ("hospital", "clinic"):
+                        continue
             
             # Type filter
             if hospital_type:

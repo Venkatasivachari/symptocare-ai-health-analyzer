@@ -1,5 +1,5 @@
 import React, { useState, useCallback } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { NavLink, Link, useNavigate } from "react-router-dom";
 import { useAuth } from "./AuthContext";
 import { useLanguage } from "./LanguageContext";
 import logo from "./ChatGPT Image Feb 1, 2026, 10_11_27 AM.png";
@@ -51,12 +51,13 @@ export default function Header({ step, minimal = false }) {
           <ul className="hidden md:flex items-center gap-8">
             {NAV_LINKS.map((link) => (
               <li key={link.key}>
-                <Link
+                <NavLink
                   to={link.to}
-                  className="text-slate-700 font-medium hover:text-blue-600 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-blue-400 rounded px-2 py-1"
+                  className={({ isActive }) => `text-slate-700 font-medium transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-blue-400 rounded px-2 py-1 ${isActive ? "text-blue-700 font-semibold" : "hover:text-blue-600"}`}
+                  onClick={closeMobile}
                 >
                   {t(link.key)}
-                </Link>
+                </NavLink>
               </li>
             ))}
           </ul>

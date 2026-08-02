@@ -10,7 +10,7 @@ from .routes.hospital_routes import router as hospital_router
 from .routes.medicine_routes import router as medicine_router
 from .routes.pharmacy_routes import router as pharmacy_router
 from .routes.emergency_realtime_routes import router as emergency_router
-from .routes.image_routes import router as image_router
+# from .routes.image_routes import router as image_router  # Temporarily disabled due to opencv-headless issue
 import traceback
 
 # ─── Create Database Tables ────────────────────────────────
@@ -65,7 +65,7 @@ app.include_router(hospital_router)
 app.include_router(medicine_router)
 app.include_router(pharmacy_router)
 app.include_router(emergency_router)
-app.include_router(image_router)
+# app.include_router(image_router)  # Temporarily disabled due to opencv-headless issue
 
 
 # ─── Health Check ───────────────────────────────────────────

@@ -4,6 +4,8 @@ import { MapContainer, TileLayer, Marker, Popup, Polyline, Circle, useMap } from
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 
+const API_BASE = process.env.REACT_APP_API_URL || "http://localhost:8000";
+
 /* ───────── Custom Map Icons ───────── */
 const userIcon = new L.DivIcon({
   className: "",
@@ -126,7 +128,7 @@ const RealtimeEmergency = () => {
   const fetchHospitals = async (lat, lon) => {
     try {
       const res = await fetch(
-        `http://localhost:8000/api/emergency/nearby-hospitals?latitude=${lat}&longitude=${lon}&radius_km=10`
+        `${API_BASE}/api/emergency/nearby-hospitals?latitude=${lat}&longitude=${lon}&radius_km=10`
       );
       if (res.ok) {
         const data = await res.json();
@@ -193,7 +195,7 @@ const RealtimeEmergency = () => {
   const sendEmergencySMS = async (lat, lon) => {
     if (smsSent) return;
     try {
-      const res = await fetch("http://localhost:8000/api/emergency/send-sms", {
+      const res = await fetch(`${API_BASE}/api/emergency/send-sms`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -234,21 +236,33 @@ const RealtimeEmergency = () => {
         setStatus("🔴 EMERGENCY ACTIVE");
 
         const hosp = await fetchHospitals(loc.latitude, loc.longitude);
-        startLocationTracking();
-        connectWebSocket(loc);
 
         try {
           const startHeaders = { "Content-Type": "application/json" };
           if (token) startHeaders["Authorization"] = `Bearer ${token}`;
-          await fetch("http://localhost:8000/api/emergency/start", {
+
+          const response = await fetch(`${API_BASE}/api/emergency/start`, {
             method: "POST",
             headers: startHeaders,
-            body: JSON.stringify({ location: loc, symptoms: "" }),
+            body: JSON.stringify({ location: loc, symptoms: "", session_id: sessionIdRef.current }),
           });
+
+          if (response.ok) {
+            const result = await response.json();
+            sessionIdRef.current = result.session_id || sessionIdRef.current;
+          } else {
+            console.warn("Emergency session start failed", response.status);
+            setStatus("Emergency session could not be started.");
+            return;
+          }
         } catch (e) {
-          // Server start failed
+          console.warn("Emergency session start failed", e);
+          setStatus("Emergency session could not be started.");
+          return;
         }
 
+        startLocationTracking();
+        connectWebSocket(loc);
         sendEmergencySMS(loc.latitude, loc.longitude);
         setTimeout(() => dispatchEmergency(hosp, loc), 3000);
       },
@@ -272,7 +286,7 @@ const RealtimeEmergency = () => {
           websocketRef.current.send(JSON.stringify({ type: "location_update", location: loc }));
         }
         fetch(
-          `http://localhost:8000/api/emergency/location-update?latitude=${loc.latitude}&longitude=${loc.longitude}&accuracy=${loc.accuracy}`,
+          `${API_BASE}/api/emergency/location-update?latitude=${loc.latitude}&longitude=${loc.longitude}&accuracy=${loc.accuracy}&session_id=${sessionIdRef.current}`,
           {
             method: "POST",
             headers: token ? { Authorization: `Bearer ${token}` } : {},
@@ -286,16 +300,26 @@ const RealtimeEmergency = () => {
 
   /* ─── WebSocket ─── */
   const connectWebSocket = (initLoc) => {
+    const clientId = sessionIdRef.current;
+    if (!clientId) {
+      console.warn("WebSocket connection skipped: no emergency session id available yet.");
+      return;
+    }
+
     try {
-      const ws = new WebSocket(`ws://localhost:8000/api/emergency/ws/${sessionIdRef.current}`);
+      const wsHost = API_BASE.replace(/^http/, "ws");
+      const ws = new WebSocket(`${wsHost}/api/emergency/ws/${clientId}`);
       websocketRef.current = ws;
-      ws.onopen = () =>
-        setTimeout(
-          () =>
-            ws.readyState === WebSocket.OPEN &&
-            ws.send(JSON.stringify({ type: "location_update", location: initLoc })),
-          100
-        );
+
+      ws.onopen = () => {
+        setStatus("WebSocket connected — streaming location.");
+        setTimeout(() => {
+          if (ws.readyState === WebSocket.OPEN) {
+            ws.send(JSON.stringify({ type: "location_update", location: initLoc }));
+          }
+        }, 100);
+      };
+
       ws.onmessage = (event) => {
         const d = JSON.parse(event.data);
         if (d.type === "location_update" && d.hospitals && d.hospitals.length) {
@@ -307,10 +331,18 @@ const RealtimeEmergency = () => {
           setStatus("🚑 Ambulance Dispatched!");
         }
       };
-      ws.onerror = () => {};
-      ws.onclose = () => {};
+
+      ws.onerror = (error) => {
+        console.warn("WebSocket error:", error);
+        setStatus("WebSocket connection error.");
+      };
+
+      ws.onclose = () => {
+        console.log("WebSocket closed");
+      };
     } catch (e) {
-      // WebSocket failed
+      console.warn("WebSocket failed", e);
+      setStatus("Failed to connect real-time stream.");
     }
   };
 
@@ -319,7 +351,7 @@ const RealtimeEmergency = () => {
     setDispatchStatus("DISPATCHING");
     try {
       const dispatchHeaders = token ? { Authorization: `Bearer ${token}` } : {};
-      const res = await fetch("http://localhost:8000/api/emergency/dispatch", {
+      const res = await fetch(`${API_BASE}/api/emergency/dispatch?session_id=${sessionIdRef.current}`, {
         method: "POST",
         headers: dispatchHeaders,
       });
@@ -360,7 +392,7 @@ const RealtimeEmergency = () => {
       websocketRef.current.send(JSON.stringify({ type: "end" }));
       websocketRef.current.close();
     }
-    await fetch("http://localhost:8000/api/emergency/end", {
+    await fetch(`${API_BASE}/api/emergency/end?session_id=${sessionIdRef.current}`, {
       method: "POST",
       headers: token ? { Authorization: `Bearer ${token}` } : {},
     }).catch(() => {});
@@ -405,6 +437,12 @@ const RealtimeEmergency = () => {
   const mapCenter = location
     ? [location.latitude, location.longitude]
     : [17.385, 78.4867];
+
+  const googleMapsEmbedUrl = location
+    ? nearestHospital
+      ? `https://www.google.com/maps/dir/?api=1&origin=${location.latitude},${location.longitude}&destination=${nearestHospital.latitude},${nearestHospital.longitude}&travelmode=driving&embed=true`
+      : `https://www.google.com/maps?q=${location.latitude},${location.longitude}&z=15&output=embed`
+    : null;
 
   /* ═══════════════════ RENDER ═══════════════════ */
   return (
@@ -554,6 +592,18 @@ const RealtimeEmergency = () => {
           )}
         </MapContainer>
       </div>
+
+      {googleMapsEmbedUrl && (
+        <div style={styles.googleMapsWrapper}>
+          <h3 style={{ margin: "0 0 10px", color: "#4da6ff" }}>🌍 Live Google Maps View</h3>
+          <iframe
+            title="Live Google Maps"
+            src={googleMapsEmbedUrl}
+            style={styles.googleMapsEmbed}
+            loading="lazy"
+          />
+        </div>
+      )}
 
       {/* ─── Ambulance Tracking Card ─── */}
       {dispatchStatus !== "PENDING" && (
@@ -905,6 +955,19 @@ const styles = {
     border: "2px solid #ff4400",
     marginBottom: 16,
     background: "#111",
+  },
+  googleMapsWrapper: {
+    marginTop: 16,
+    marginBottom: 24,
+    borderRadius: 16,
+    overflow: "hidden",
+    border: "2px solid rgba(77, 170, 255, 0.25)",
+    background: "#000",
+  },
+  googleMapsEmbed: {
+    width: "100%",
+    minHeight: 320,
+    border: "none",
   },
   mapTitle: {
     background: "linear-gradient(90deg, #1a1a2e, #16213e)",
